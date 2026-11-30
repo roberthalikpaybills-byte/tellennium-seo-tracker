@@ -3065,8 +3065,8 @@
       "note": "Title, meta, and H2 were verified live 10/21 and stay done. The leftover typo was asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: change the first FAQ-list link text 'Telecom Expence Management - Implementation of Outsourced TEM' to 'telecom expense management services' (link target stays the same) on the TEM Guide and the FAQ page."
     }
   ],
-  "lastUpdated": "Mon 11/30 ~3:00 PM ET",
-  "updateNote": "Mon 11/30 ~3:00 PM ET: B Dub live check via WordPress REST (checked this run). Post 53421 (Outsource vs. In-House TEM: How to Choose the Right Model) now shows the final ID21 title and opening and is published, modified 11/30 12:30 PM ET. No other posts or pages changed since 11/24 4:15 PM ET, so no tracker status moved.",
+  "lastUpdated": "Mon 11/30 ~3:29 PM ET",
+  "updateNote": "Mon 11/30 ~3:29 PM ET: logged Rob's 11/30 3:27 PM ET email to Randy as hub R-012 (delete the duplicate line under the H2 The TEM Market No Longer Offers One Kind of Solution on ID19 / post 51269). Waiting on Randy. No numbered SEO item changed. Mon 11/30 ~3:00 PM ET: B Dub live check via WordPress REST (checked this run). Post 53421 (Outsource vs. In-House TEM: How to Choose the Right Model) now shows the final ID21 title and opening and is published, modified 11/30 12:30 PM ET. No other posts or pages changed since 11/24 4:15 PM ET, so no tracker status moved.",
   "seoPipeline": {
     "title": "SEO Pipeline",
     "subtitle": "Top three focus for full green close this week.",
@@ -3153,6 +3153,11 @@
   },
   "banner": "Updates log backfilled for all 36 items, Oct 13, 2026",
   "systemUpdates": [
+    {
+      "date": "2026-11-30",
+      "time": "3:29 PM ET",
+      "text": "Mon 11/30 ~3:29 PM ET: logged Rob's 11/30 3:27 PM ET email to Randy (transit@twc.com), subject Blog Fix: Telecom Expense Management Solutions Compared, as hub R-012. Exact fix: delete the duplicate line under the H2 The TEM Market No Longer Offers One Kind of Solution on ID19 (post 51269, https://tellennium.com/telecom-expense-management-solutions-compared-what-enterprises-are-choosing-today/). Keep the H2; remove only the repeated line of the same text that follows it. Waiting on Randy. Do not nudge (just sent). WP REST 11/30 about 3:29 PM ET: post 51269 last modified 14 Oct 2026, 1:58 PM ET, so the fix is not live yet. Page-error screenshot filed at /sent/2026-11-30-randy/. No numbered SEO item changed."
+    },
     {
       "date": "2026-11-25",
       "time": "11:45 AM ET",
