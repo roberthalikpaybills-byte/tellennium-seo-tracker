@@ -1,5 +1,5 @@
 {
-  "updated": "Tue 12/1 ~4:25 PM ET",
+  "updated": "Tue 12/1 ~4:55 PM ET",
   "title": "Tellennium SEO Action Tracker",
   "about": "Single source for the shared SEO tracker. Edit this file, commit, push.",
   "legend": {
@@ -1757,8 +1757,8 @@
       "updates": [
         {
           "date": "2026-12-01",
-          "time": "4:25 PM",
-          "text": "Tue 12/1 ~4:25 PM ET: Rob emailed Randy the ID26 cost-article refresh (with ID25) at 4:01 PM ET, subject Blogs Ready to Post: TEM Cost & Managed Telecom Services. Email filed at /sent/2026-12-01-randy/. The ID26 target is the same cost page this item watches (post 28531). B Dub WP REST via WebFetch about 4:21 PM ET: post 28531 is still unmodified since 10/14 2:13 PM ET, so the refresh and the R-005 calculator sentence are still not live. #18 status is unchanged (Waiting / on hold for the interactive calculator).",
+          "time": "4:55 PM",
+          "text": "Tue 12/1 ~4:55 PM ET: Correction. ID26 was already sent 11/25 12:15 PM ET. Rob's 12/1 4:01 PM ET email (with ID25), subject Blogs Ready to Post: TEM Cost & Managed Telecom Services, was the follow-up giving Randy the go-ahead to post. Filed at /sent/2026-12-01-randy/. The ID26 target is the same cost page this item watches (post 28531). B Dub WP REST via WebFetch about 4:21 PM ET: post 28531 is still unmodified since 10/14 2:13 PM ET, so the refresh and the R-005 calculator sentence are still not live. #18 status is unchanged (Waiting / on hold for the interactive calculator).",
           "verified": "2026-12-01: B Dub WP REST via WebFetch, post 28531 last modified 2026-10-14T18:13:40Z (10/14 2:13 PM ET)."
         },
         {
@@ -1798,7 +1798,10 @@
           "verified": true
         }
       ],
-      "lastUpdate": "2026-12-01",
+      "lastUpdate": {
+        "date": "2026-12-01",
+        "by": "B Dub"
+      },
       "updateText": "#18 reset check 11/23 ~12:45 PM ET (B Dub WP REST): TEM cost post 28531 still unmodified since 10/14 (R-005 On hold). Calculator page 14968 (modified 11/12) and TEM service page 46835 calculator links (modified 11/13) are live.",
       "sent": "/sent/2026-12-01-randy/"
     },
@@ -3099,8 +3102,8 @@
       "note": "Title, meta, and H2 were verified live 10/21 and stay done. The leftover typo was asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: change the first FAQ-list link text 'Telecom Expence Management - Implementation of Outsourced TEM' to 'telecom expense management services' (link target stays the same) on the TEM Guide and the FAQ page."
     }
   ],
-  "lastUpdated": "Tue 12/1 ~4:25 PM ET",
-  "updateNote": "Tue 12/1 ~4:25 PM ET: Logged Rob's 12/1 4:01 PM ET email to Randy Nickless (transit@twc.com), cc Steve Phipps and Shawn Veitz, subject Blogs Ready to Post: TEM Cost & Managed Telecom Services (ID25 and ID26). Screenshot filed at /sent/2026-12-01-randy/. B Dub WP REST via WebFetch about 4:21 PM ET: neither blog is live. ID25 (new article) was not found by title or likely slugs. ID26 refresh target post 28531 is still titled How Much Will a Telecom Expense Management Service Cost, last modified 10/14 2:13 PM ET. This corrects earlier hub Sent dates of 11/5 (ID25) and 11/25 12:15 PM ET (ID26). No numbered SEO item changed. Prior note: Tue 12/1 ~3:10 PM ET: B Dub live check via WordPress REST (checked this run). Correction: REST times are UTC, so post 53445 (MMS vs MDM: What's the Difference?) was published 11/30 5:53 PM ET and last edited 12/1 1:50 PM ET (the 12:15 PM entry mislabeled these). Still not confirmed as the ID23 refresh, since it sits at a different address than ID23 planned. ID21 (post 53421), post 51269, the guide pages and the main service pages show no new edits. ID28 stays at Graded (not sent to Randy). Mon 11/30 ~6:20 PM ET: After Randy's 11/30 6:03 PM ET 'These are done as well' reply, B Dub rechecked the 11/23 SEO Items Sync Word-doc items live. Pages unchanged since 11/24. #12, #6, and #13 still verified live; they stay Follow up until Rob marks Completed. #33 still partial on the TEM service page (rows 2 and 9 not done; rows 6 and 7 incomplete; rows 1, 3, 4, 5, and 8 done). #36 typo 'Expence' still on the TEM Guide first FAQ and the FAQ page; both now read 'Telecom Expence Management Services' (the old 'Implementation of Outsourced TEM' wording is gone). Optional SaaS Guide Further Reading articles still live. Mon 11/30 ~6:05 PM ET: B Dub live check via WordPress REST and page content (checked this run). ID19 (post 51269) was edited by Randy at 5:37 PM ET: the duplicate line under the H2 The TEM Market No Longer Offers One Kind of Solution is gone, the heading now appears once. R-012 is Done - verified live. ID21 (post 53421) unchanged since 12:30 PM ET. No other posts or pages changed. Mon 11/30 ~3:29 PM ET: logged Rob's 11/30 3:27 PM ET email to Randy as hub R-012 (delete the duplicate line under the H2 The TEM Market No Longer Offers One Kind of Solution on ID19 / post 51269). Waiting on Randy. No numbered SEO item changed. Mon 11/30 ~3:00 PM ET: B Dub live check via WordPress REST (checked this run). Post 53421 (Outsource vs. In-House TEM: How to Choose the Right Model) now shows the final ID21 title and opening and is published, modified 11/30 12:30 PM ET. No other posts or pages changed since 11/24 4:15 PM ET, so no tracker status moved.",
+  "lastUpdated": "Tue 12/1 ~4:55 PM ET",
+  "updateNote": "Tue 12/1 ~4:55 PM ET: Correction. ID25 was already sent 11/5 and ID26 was already sent 11/25 12:15 PM ET; those original Sent dates are restored. Rob's 12/1 4:01 PM ET email to Randy (cc Steve and Shawn), subject Blogs Ready to Post: TEM Cost & Managed Telecom Services, was the follow-up giving Randy the go-ahead to post, not the first send. Filed at /sent/2026-12-01-randy/. B Dub WP REST via WebFetch about 4:21 PM ET still stands: neither blog is live. The 4:25 PM ET tracker note that treated this email as the first send was wrong. No numbered SEO item status changed. Prior note: Tue 12/1 ~3:10 PM ET: B Dub live check via WordPress REST (checked this run). Correction: REST times are UTC, so post 53445 (MMS vs MDM: What's the Difference?) was published 11/30 5:53 PM ET and last edited 12/1 1:50 PM ET (the 12:15 PM entry mislabeled these). Still not confirmed as the ID23 refresh, since it sits at a different address than ID23 planned. ID21 (post 53421), post 51269, the guide pages and the main service pages show no new edits. ID28 stays at Graded (not sent to Randy). Mon 11/30 ~6:20 PM ET: After Randy's 11/30 6:03 PM ET 'These are done as well' reply, B Dub rechecked the 11/23 SEO Items Sync Word-doc items live. Pages unchanged since 11/24. #12, #6, and #13 still verified live; they stay Follow up until Rob marks Completed. #33 still partial on the TEM service page (rows 2 and 9 not done; rows 6 and 7 incomplete; rows 1, 3, 4, 5, and 8 done). #36 typo 'Expence' still on the TEM Guide first FAQ and the FAQ page; both now read 'Telecom Expence Management Services' (the old 'Implementation of Outsourced TEM' wording is gone). Optional SaaS Guide Further Reading articles still live. Mon 11/30 ~6:05 PM ET: B Dub live check via WordPress REST and page content (checked this run). ID19 (post 51269) was edited by Randy at 5:37 PM ET: the duplicate line under the H2 The TEM Market No Longer Offers One Kind of Solution is gone, the heading now appears once. R-012 is Done - verified live. ID21 (post 53421) unchanged since 12:30 PM ET. No other posts or pages changed. Mon 11/30 ~3:29 PM ET: logged Rob's 11/30 3:27 PM ET email to Randy as hub R-012 (delete the duplicate line under the H2 The TEM Market No Longer Offers One Kind of Solution on ID19 / post 51269). Waiting on Randy. No numbered SEO item changed. Mon 11/30 ~3:00 PM ET: B Dub live check via WordPress REST (checked this run). Post 53421 (Outsource vs. In-House TEM: How to Choose the Right Model) now shows the final ID21 title and opening and is published, modified 11/30 12:30 PM ET. No other posts or pages changed since 11/24 4:15 PM ET, so no tracker status moved.",
   "seoPipeline": {
     "title": "SEO Pipeline",
     "subtitle": "Top three focus for full green close this week.",
