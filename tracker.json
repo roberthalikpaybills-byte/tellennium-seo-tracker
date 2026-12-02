@@ -2453,7 +2453,7 @@
       "howTo": "1) Build a target list of TEM/IT/finance podcasts.\n2) Pitch Shawn and Greg as guests; prioritize shows that publish transcripts (AI-citation value).\n3) Repurpose each appearance on-site (embed + transcript).\nDone when: 1-2 appearances are booked and transcripts published.",
       "page": "Thought leadership / AEO",
       "owner": "Steve",
-      "due": "2027",
+      "due": "Dec",
       "week": "Wk 14+ (Oct)",
       "sheetStatus": "On hold",
       "status": "On hold",
@@ -2464,14 +2464,14 @@
         "steve": "hold",
         "dev": "na"
       },
-      "waitingOn": "Steve (on hold until 2027)",
+      "waitingOn": "Steve (on hold, Dec)",
       "verified": "",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Steve: podcasts on hold; revisit in 2027 (Steve Loom 12/2, Rob confirmed 12/2 3:35 PM ET).",
+      "nextStep": "Steve: podcasts on hold until December.",
       "updates": [
         {
           "date": "2026-10-15",
@@ -2964,26 +2964,26 @@
       "action": "NEW: Fix two main-menu links: point 'Guides >' at a guides hub and 'FAQs >' at the live TEM FAQ URL.",
       "howTo": "1) Resources > 'Guides >' currently links to /telecom-expense-management/, so every page sends the service page a link with the anchor 'Guides'. Repoint it to /articles/ or a guides landing page.\n2) Resources > 'FAQs >' links to /telecom-expense-management-faqs/, the old URL in the redirect chain (see #15). Repoint it to /telecom-expense-management-tem-faq/.\nDone when: neither menu item links to the service page or to a redirecting URL.",
       "page": "Sitewide main navigation (Resources menu)",
-      "owner": "Dev",
-      "due": "Oct 16",
+      "owner": "Randy",
+      "due": "2027",
       "week": "Wk 14+ (Oct)",
-      "sheetStatus": "Not started",
-      "status": "Waiting",
+      "sheetStatus": "On hold",
+      "status": "On hold",
       "light": "yellow",
       "parties": {
         "rob": "na",
-        "randy": "na",
-        "steve": "open",
-        "dev": "waiting"
+        "randy": "hold",
+        "steve": "na",
+        "dev": "na"
       },
-      "waitingOn": "Steve then Dev",
+      "waitingOn": "Randy (later, 2027)",
       "verified": "Mon 11/23 ~12:45 PM ET (B Dub WebFetch): /telecom-expense-management-faqs/ still loads 200 OK (not redirected); header menu links still waiting on Steve then Dev.",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Steve: pass to the developer; Dev fixes the two menu links.",
+      "nextStep": "Randy: fix the two main-menu links in 2027 (Steve Loom 12/2, Rob confirmed 12/2 3:37 PM ET).",
       "updates": [
         {
           "date": "2026-11-23",
