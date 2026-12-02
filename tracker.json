@@ -1,5 +1,5 @@
 {
-  "updated": "Wed 12/2 ~12:25 PM ET",
+  "updated": "Wed 12/2 ~12:20 PM ET",
   "title": "Tellennium SEO Action Tracker",
   "about": "Single source for the shared SEO tracker. Edit this file, commit, push.",
   "legend": {
@@ -98,7 +98,7 @@
         "dev": "na"
       },
       "waitingOn": "Rob (decide: redirect old 25784 to the new post, restore the MMS vs TEM page), then Randy",
-      "verified": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID23 went live 11/30 5:53 PM ET as a NEW post 53445 at https://tellennium.com/mms-vs-mdm-whats-the-difference/ (title MMS vs MDM: What's the Difference?), not at the old address as planned. Old post 25784 is still live at https://tellennium.com/managed-mobility-services-mms-vs-mobile-device-management-mdm-whats-the-difference/ with its 2023 text and old title (last modified 10/14 2:13 PM ET), so two MMS vs MDM pages now compete. Post 25865 (the MMS vs TEM page, Part 2) is no longer public: REST by ID returns 401, slug managed-mobility-services-vs-telecom-expense-management-whats-the-difference returns [], and that URL returns 404 (WebFetch). Its 12/1 ~12:15 PM ET check still found it public. Needs Rob's decision, then a Randy note.",
+      "verified": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID23 went live 11/30 5:53 PM ET as a NEW post 53445 at https://tellennium.com/mms-vs-mdm-whats-the-difference/ (title MMS vs MDM: What's the Difference?), not at the old address as planned. Old post 25784 is still live at https://tellennium.com/managed-mobility-services-mms-vs-mobile-device-management-mdm-whats-the-difference/ with its 2023 text and old title (last modified 10/14 2:13 PM ET), so two MMS vs MDM pages now compete. Post 25865 (the MMS vs TEM page, Part 2) is no longer public: REST by ID returns 401, slug managed-mobility-services-vs-telecom-expense-management-whats-the-difference returns [], and that URL returns 404 (WebFetch). Its 12/1 ~12:15 PM ET check still found it public. Needs Rob's decision, then a Randy note.",
       "sheetDiff": "Sheet says Done; dashboard shows Follow up (follow-up still open).",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
@@ -108,8 +108,8 @@
       "updates": [
         {
           "date": "2026-12-02",
-          "time": "12:20 PM ET",
-          "text": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID23 went live 11/30 5:53 PM ET as a NEW post 53445 at https://tellennium.com/mms-vs-mdm-whats-the-difference/ (title MMS vs MDM: What's the Difference?), not at the old address as planned. Old post 25784 is still live at https://tellennium.com/managed-mobility-services-mms-vs-mobile-device-management-mdm-whats-the-difference/ with its 2023 text and old title (last modified 10/14 2:13 PM ET), so two MMS vs MDM pages now compete. Post 25865 (the MMS vs TEM page, Part 2) is no longer public: REST by ID returns 401, slug managed-mobility-services-vs-telecom-expense-management-whats-the-difference returns [], and that URL returns 404 (WebFetch). Its 12/1 ~12:15 PM ET check still found it public. Needs Rob's decision, then a Randy note.",
+          "time": "12:17 PM ET",
+          "text": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID23 went live 11/30 5:53 PM ET as a NEW post 53445 at https://tellennium.com/mms-vs-mdm-whats-the-difference/ (title MMS vs MDM: What's the Difference?), not at the old address as planned. Old post 25784 is still live at https://tellennium.com/managed-mobility-services-mms-vs-mobile-device-management-mdm-whats-the-difference/ with its 2023 text and old title (last modified 10/14 2:13 PM ET), so two MMS vs MDM pages now compete. Post 25865 (the MMS vs TEM page, Part 2) is no longer public: REST by ID returns 401, slug managed-mobility-services-vs-telecom-expense-management-whats-the-difference returns [], and that URL returns 404 (WebFetch). Its 12/1 ~12:15 PM ET check still found it public. Needs Rob's decision, then a Randy note.",
           "verified": true
         },
         {
@@ -147,7 +147,7 @@
         "date": "2026-12-02",
         "by": "B Dub"
       },
-      "updateText": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID23 went live 11/30 5:53 PM ET as a NEW post 53445 at https://tellennium.com/mms-vs-mdm-whats-the-difference/ (title MMS vs MDM: What's the Difference?), not at the old address as planned. Old post 25784 is still live at https://tellennium.com/managed-mobility-services-mms-vs-mobile-device-management-mdm-whats-the-difference/ with its 2023 text and old title (last modified 10/14 2:13 PM ET), so two MMS vs MDM pages now compete. Post 25865 (the MMS vs TEM page, Part 2) is no longer public: REST by ID returns 401, slug managed-mobility-services-vs-telecom-expense-management-whats-the-difference returns [], and that URL returns 404 (WebFetch). Its 12/1 ~12:15 PM ET check still found it public. Needs Rob's decision, then a Randy note.",
+      "updateText": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID23 went live 11/30 5:53 PM ET as a NEW post 53445 at https://tellennium.com/mms-vs-mdm-whats-the-difference/ (title MMS vs MDM: What's the Difference?), not at the old address as planned. Old post 25784 is still live at https://tellennium.com/managed-mobility-services-mms-vs-mobile-device-management-mdm-whats-the-difference/ with its 2023 text and old title (last modified 10/14 2:13 PM ET), so two MMS vs MDM pages now compete. Post 25865 (the MMS vs TEM page, Part 2) is no longer public: REST by ID returns 401, slug managed-mobility-services-vs-telecom-expense-management-whats-the-difference returns [], and that URL returns 404 (WebFetch). Its 12/1 ~12:15 PM ET check still found it public. Needs Rob's decision, then a Randy note.",
       "doneNote": "Pages 1-4 verified live 10/22. Remaining gap on Page 5: post 25865 still carries the 'MMS vs MDM' title over its 2023 MMS vs TEM body until ID23 + Part 2 go live."
     },
     {
@@ -470,7 +470,7 @@
         "dev": "na"
       },
       "waitingOn": "Rob",
-      "verified": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID8 post 53245 last modified 11/24 7:37 AM ET; pages unchanged since the 11/30 evening recheck. Ready for Rob to mark Completed.",
+      "verified": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID8 post 53245 last modified 11/24 7:37 AM ET; pages unchanged since the 11/30 evening recheck. Ready for Rob to mark Completed.",
       "sheetDiff": "Sheet says Done; dashboard shows Follow up, verified live, waiting on Rob to mark Completed.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
@@ -480,8 +480,8 @@
       "updates": [
         {
           "date": "2026-12-02",
-          "time": "12:20 PM ET",
-          "text": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID8 post 53245 last modified 11/24 7:37 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
+          "time": "12:17 PM ET",
+          "text": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID8 post 53245 last modified 11/24 7:37 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
           "verified": true
         },
         {
@@ -586,7 +586,7 @@
         "date": "2026-12-02",
         "by": "B Dub"
       },
-      "updateText": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID8 post 53245 last modified 11/24 7:37 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
+      "updateText": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID8 post 53245 last modified 11/24 7:37 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
       "doneNote": "Randy's part reported done 10/29. Verified: Article schema with a named author on 294 of the 300 newest posts."
     },
     {
@@ -1074,7 +1074,7 @@
         "dev": "na"
       },
       "waitingOn": "Rob",
-      "verified": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): audit guide post 51254 last modified 11/24 8:12 AM ET; pages unchanged since the 11/30 evening recheck. Ready for Rob to mark Completed.",
+      "verified": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): audit guide post 51254 last modified 11/24 8:12 AM ET; pages unchanged since the 11/30 evening recheck. Ready for Rob to mark Completed.",
       "sheetDiff": "Sheet says Done; dashboard shows Follow up, verified live, waiting on Rob to mark Completed.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
@@ -1084,8 +1084,8 @@
       "updates": [
         {
           "date": "2026-12-02",
-          "time": "12:20 PM ET",
-          "text": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): audit guide post 51254 last modified 11/24 8:12 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
+          "time": "12:17 PM ET",
+          "text": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): audit guide post 51254 last modified 11/24 8:12 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
           "verified": true
         },
         {
@@ -1245,7 +1245,7 @@
           "verified": true
         }
       ],
-      "updateText": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): audit guide post 51254 last modified 11/24 8:12 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
+      "updateText": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): audit guide post 51254 last modified 11/24 8:12 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
       "lastUpdate": {
         "date": "2026-12-02",
         "by": "B Dub"
@@ -1273,7 +1273,7 @@
         "dev": "na"
       },
       "waitingOn": "Rob",
-      "verified": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM Guide post 27665 last modified 11/24 11:08 AM ET and TEM service page 46835 last modified 11/24 9:14 AM ET; pages unchanged since the 11/30 evening recheck. Ready for Rob to mark Completed.",
+      "verified": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM Guide post 27665 last modified 11/24 11:08 AM ET and TEM service page 46835 last modified 11/24 9:14 AM ET; pages unchanged since the 11/30 evening recheck. Ready for Rob to mark Completed.",
       "sheetDiff": "Sheet says Done; dashboard shows Follow up, verified live, waiting on Rob to mark Completed.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
@@ -1283,8 +1283,8 @@
       "updates": [
         {
           "date": "2026-12-02",
-          "time": "12:20 PM ET",
-          "text": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM Guide post 27665 last modified 11/24 11:08 AM ET and TEM service page 46835 last modified 11/24 9:14 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
+          "time": "12:17 PM ET",
+          "text": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM Guide post 27665 last modified 11/24 11:08 AM ET and TEM service page 46835 last modified 11/24 9:14 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
           "verified": true
         },
         {
@@ -1334,7 +1334,7 @@
         "date": "2026-12-02",
         "by": "B Dub"
       },
-      "updateText": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM Guide post 27665 last modified 11/24 11:08 AM ET and TEM service page 46835 last modified 11/24 9:14 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
+      "updateText": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM Guide post 27665 last modified 11/24 11:08 AM ET and TEM service page 46835 last modified 11/24 9:14 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
       "note": "Solutions Compared inbound links verified live (rechecked 11/25 about 11:40 AM ET). Ready for Rob to mark Completed."
     },
     {
@@ -1771,7 +1771,7 @@
         "dev": "waiting"
       },
       "waitingOn": "Randy",
-      "verified": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM cost post 28531 still last modified 10/14 2:13 PM ET, so the calculator sentence is not on it. The ID26 refresh of this post (sent to Randy 11/25 12:15 PM ET; go-ahead follow-up 12/1 4:01 PM ET) carries the calculator placement. Calculator page 14968 last modified 11/12 2:51 PM ET.",
+      "verified": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM cost post 28531 still last modified 10/14 2:13 PM ET, so the calculator sentence is not on it. The ID26 refresh of this post (sent to Randy 11/25 12:15 PM ET; go-ahead follow-up 12/1 4:01 PM ET) carries the calculator placement. Calculator page 14968 last modified 11/12 2:51 PM ET.",
       "sheetDiff": "Sheet says In progress; Rob's part is done, waiting on Randy.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1790797144264&OR=EXCEL%2DWEB%2EBODY%2ENT&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
@@ -1781,8 +1781,8 @@
       "updates": [
         {
           "date": "2026-12-02",
-          "time": "12:20 PM ET",
-          "text": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM cost post 28531 still last modified 10/14 2:13 PM ET, so the calculator sentence is not on it. The ID26 refresh of this post (sent to Randy 11/25 12:15 PM ET; go-ahead follow-up 12/1 4:01 PM ET) carries the calculator placement. Calculator page 14968 last modified 11/12 2:51 PM ET.",
+          "time": "12:17 PM ET",
+          "text": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM cost post 28531 still last modified 10/14 2:13 PM ET, so the calculator sentence is not on it. The ID26 refresh of this post (sent to Randy 11/25 12:15 PM ET; go-ahead follow-up 12/1 4:01 PM ET) carries the calculator placement. Calculator page 14968 last modified 11/12 2:51 PM ET.",
           "verified": true
         },
         {
@@ -1832,7 +1832,7 @@
         "date": "2026-12-02",
         "by": "B Dub"
       },
-      "updateText": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM cost post 28531 still last modified 10/14 2:13 PM ET, so the calculator sentence is not on it. The ID26 refresh of this post (sent to Randy 11/25 12:15 PM ET; go-ahead follow-up 12/1 4:01 PM ET) carries the calculator placement. Calculator page 14968 last modified 11/12 2:51 PM ET.",
+      "updateText": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM cost post 28531 still last modified 10/14 2:13 PM ET, so the calculator sentence is not on it. The ID26 refresh of this post (sent to Randy 11/25 12:15 PM ET; go-ahead follow-up 12/1 4:01 PM ET) carries the calculator placement. Calculator page 14968 last modified 11/12 2:51 PM ET.",
       "sent": "/sent/2026-12-01-randy/"
     },
     {
@@ -1920,7 +1920,7 @@
         "dev": "na"
       },
       "waitingOn": "Randy",
-      "verified": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): still no page or post at slug managed-telecom-services, and no ID25 post among the newest posts (newest are 53445 and 53421). ID25 (Managed Telecom Services blog) was sent 11/5, with a go-ahead follow-up to Randy 12/1 4:01 PM ET; still Sent (pending publish).",
+      "verified": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): still no page or post at slug managed-telecom-services, and no ID25 post among the newest posts (newest are 53445 and 53421). ID25 (Managed Telecom Services blog) was sent 11/5, with a go-ahead follow-up to Randy 12/1 4:01 PM ET; still Sent (pending publish).",
       "sheetDiff": "Sheet says In progress; Rob's part is done, waiting on Randy.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1790797144264&OR=EXCEL%2DWEB%2EBODY%2ENT&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
@@ -1930,8 +1930,8 @@
       "updates": [
         {
           "date": "2026-12-02",
-          "time": "12:20 PM ET",
-          "text": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): still no page or post at slug managed-telecom-services, and no ID25 post among the newest posts (newest are 53445 and 53421). ID25 (Managed Telecom Services blog) was sent 11/5, with a go-ahead follow-up to Randy 12/1 4:01 PM ET; still Sent (pending publish).",
+          "time": "12:17 PM ET",
+          "text": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): still no page or post at slug managed-telecom-services, and no ID25 post among the newest posts (newest are 53445 and 53421). ID25 (Managed Telecom Services blog) was sent 11/5, with a go-ahead follow-up to Randy 12/1 4:01 PM ET; still Sent (pending publish).",
           "verified": true
         },
         {
@@ -2029,7 +2029,7 @@
         "date": "2026-12-02",
         "by": "B Dub"
       },
-      "updateText": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): still no page or post at slug managed-telecom-services, and no ID25 post among the newest posts (newest are 53445 and 53421). ID25 (Managed Telecom Services blog) was sent 11/5, with a go-ahead follow-up to Randy 12/1 4:01 PM ET; still Sent (pending publish)."
+      "updateText": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): still no page or post at slug managed-telecom-services, and no ID25 post among the newest posts (newest are 53445 and 53421). ID25 (Managed Telecom Services blog) was sent 11/5, with a go-ahead follow-up to Randy 12/1 4:01 PM ET; still Sent (pending publish)."
     },
     {
       "id": "21",
@@ -2798,8 +2798,8 @@
       "updates": [
         {
           "date": "2026-12-02",
-          "time": "12:20 PM ET",
-          "text": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM service page 46835 still last modified 11/24 9:14 AM ET, so the remaining #33 gaps from the 11/30 recheck are still open (row 2 heading, row 6 old heading, row 7 heading plus leftover list and closing paragraph, row 9 image alt). FAQ hold still in place. Waiting on Randy.",
+          "time": "12:17 PM ET",
+          "text": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM service page 46835 still last modified 11/24 9:14 AM ET, so the remaining #33 gaps from the 11/30 recheck are still open (row 2 heading, row 6 old heading, row 7 heading plus leftover list and closing paragraph, row 9 image alt). FAQ hold still in place. Waiting on Randy.",
           "verified": true
         },
         {
@@ -2868,7 +2868,7 @@
         "date": "2026-12-02",
         "by": "B Dub"
       },
-      "updateText": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM service page 46835 still last modified 11/24 9:14 AM ET, so the remaining #33 gaps from the 11/30 recheck are still open (row 2 heading, row 6 old heading, row 7 heading plus leftover list and closing paragraph, row 9 image alt). FAQ hold still in place. Waiting on Randy."
+      "updateText": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM service page 46835 still last modified 11/24 9:14 AM ET, so the remaining #33 gaps from the 11/30 recheck are still open (row 2 heading, row 6 old heading, row 7 heading plus leftover list and closing paragraph, row 9 image alt). FAQ hold still in place. Waiting on Randy."
     },
     {
       "id": "34",
@@ -3053,8 +3053,8 @@
       "updates": [
         {
           "date": "2026-12-02",
-          "time": "12:20 PM ET",
-          "text": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM Guide post 27665 (modified 11/24 11:08 AM ET) and FAQ post 42791 (modified 11/24 11:05 AM ET) unchanged, so the 'Telecom Expence Management Services' link text is still on both. Waiting on Randy.",
+          "time": "12:17 PM ET",
+          "text": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM Guide post 27665 (modified 11/24 11:08 AM ET) and FAQ post 42791 (modified 11/24 11:05 AM ET) unchanged, so the 'Telecom Expence Management Services' link text is still on both. Waiting on Randy.",
           "verified": true
         },
         {
@@ -3146,12 +3146,12 @@
         "date": "2026-12-02",
         "by": "B Dub"
       },
-      "updateText": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM Guide post 27665 (modified 11/24 11:08 AM ET) and FAQ post 42791 (modified 11/24 11:05 AM ET) unchanged, so the 'Telecom Expence Management Services' link text is still on both. Waiting on Randy.",
+      "updateText": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM Guide post 27665 (modified 11/24 11:08 AM ET) and FAQ post 42791 (modified 11/24 11:05 AM ET) unchanged, so the 'Telecom Expence Management Services' link text is still on both. Waiting on Randy.",
       "note": "Title, meta, and H2 were verified live 10/21 and stay done. The leftover typo was asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: change the first FAQ-list link text 'Telecom Expence Management - Implementation of Outsourced TEM' to 'telecom expense management services' (link target stays the same) on the TEM Guide and the FAQ page."
     }
   ],
-  "lastUpdated": "Wed 12/2 ~12:25 PM ET",
-  "updateNote": "Wed 12/2 ~12:25 PM ET: B Dub live recheck before Rob's 2 PM ET review. #6, #12, #13 unchanged and still ready for Rob to mark Completed. #33 and #36 gaps still open (pages unchanged since 11/24). New: #2 / ID23 went live as a new post 53445 while old MMS vs MDM post 25784 is still live, and the MMS vs TEM page (post 25865) now returns 404. #18 and #20 checks refreshed. Nothing marked Completed.",
+  "lastUpdated": "Wed 12/2 ~12:20 PM ET",
+  "updateNote": "Wed 12/2 ~12:20 PM ET: B Dub live recheck before Rob's 2 PM ET review. #6, #12, #13 unchanged and still ready for Rob to mark Completed. #33 and #36 gaps still open (pages unchanged since 11/24). New: #2 / ID23 went live as a new post 53445 while old MMS vs MDM post 25784 is still live, and the MMS vs TEM page (post 25865) now returns 404. #18 and #20 checks refreshed. Nothing marked Completed.",
   "seoPipeline": {
     "title": "SEO Pipeline",
     "subtitle": "Top three focus for full green close this week.",
@@ -3240,8 +3240,8 @@
   "systemUpdates": [
     {
       "date": "2026-12-02",
-      "time": "12:25 PM ET",
-      "text": "Wed 12/2 ~12:25 PM ET: B Dub live recheck before Rob's 2 PM ET review. #6, #12, #13 unchanged and still ready for Rob to mark Completed. #33 and #36 gaps still open (pages unchanged since 11/24). New: #2 / ID23 went live as a new post 53445 while old MMS vs MDM post 25784 is still live, and the MMS vs TEM page (post 25865) now returns 404. #18 and #20 checks refreshed. Nothing marked Completed."
+      "time": "12:20 PM ET",
+      "text": "Wed 12/2 ~12:20 PM ET: B Dub live recheck before Rob's 2 PM ET review. #6, #12, #13 unchanged and still ready for Rob to mark Completed. #33 and #36 gaps still open (pages unchanged since 11/24). New: #2 / ID23 went live as a new post 53445 while old MMS vs MDM post 25784 is still live, and the MMS vs TEM page (post 25865) now returns 404. #18 and #20 checks refreshed. Nothing marked Completed."
     },
     {
       "date": "2026-11-30",
@@ -3472,7 +3472,7 @@
     {
       "ref": "#2 / ID23",
       "who": "Rob, then Randy",
-      "text": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID23 went live 11/30 5:53 PM ET as a NEW post 53445 at https://tellennium.com/mms-vs-mdm-whats-the-difference/ (title MMS vs MDM: What's the Difference?), not at the old address as planned. Old post 25784 is still live at https://tellennium.com/managed-mobility-services-mms-vs-mobile-device-management-mdm-whats-the-difference/ with its 2023 text and old title (last modified 10/14 2:13 PM ET), so two MMS vs MDM pages now compete. Post 25865 (the MMS vs TEM page, Part 2) is no longer public: REST by ID returns 401, slug managed-mobility-services-vs-telecom-expense-management-whats-the-difference returns [], and that URL returns 404 (WebFetch). Its 12/1 ~12:15 PM ET check still found it public. Needs Rob's decision, then a Randy note.",
+      "text": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID23 went live 11/30 5:53 PM ET as a NEW post 53445 at https://tellennium.com/mms-vs-mdm-whats-the-difference/ (title MMS vs MDM: What's the Difference?), not at the old address as planned. Old post 25784 is still live at https://tellennium.com/managed-mobility-services-mms-vs-mobile-device-management-mdm-whats-the-difference/ with its 2023 text and old title (last modified 10/14 2:13 PM ET), so two MMS vs MDM pages now compete. Post 25865 (the MMS vs TEM page, Part 2) is no longer public: REST by ID returns 401, slug managed-mobility-services-vs-telecom-expense-management-whats-the-difference returns [], and that URL returns 404 (WebFetch). Its 12/1 ~12:15 PM ET check still found it public. Needs Rob's decision, then a Randy note.",
       "next": "Rob decides the ask (redirect the old MMS vs MDM post; restore the MMS vs TEM page). Then one Randy note."
     },
     {
@@ -3508,7 +3508,7 @@
     {
       "ref": "Homepage title",
       "who": "Randy",
-      "text": "Wed 12/2 ~12:20 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): page 14 (modified 11/14 11:24 AM ET) Yoast document title is still 'Enterprise Expense Management - Telecom Expense Management Services - Mobility Management - Lifecycle Management - Tellennium - Tellennium'. First found 10/22 1:28 PM ET. Not in the 11/23 SEO Items Sync doc.",
+      "text": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): page 14 (modified 11/14 11:24 AM ET) Yoast document title is still 'Enterprise Expense Management - Telecom Expense Management Services - Mobility Management - Lifecycle Management - Tellennium - Tellennium'. First found 10/22 1:28 PM ET. Not in the 11/23 SEO Items Sync doc.",
       "next": "Small Randy fix: drop the extra ' - Tellennium' so the document title ends with a single Tellennium. Verify the title live once done."
     },
     {
