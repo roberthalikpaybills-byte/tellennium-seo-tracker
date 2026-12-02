@@ -1,5 +1,5 @@
 {
-  "updated": "Wed 12/2 ~1:50 PM ET",
+  "updated": "Wed 12/2 ~3:02 PM ET",
   "title": "Tellennium SEO Action Tracker",
   "about": "Single source for the shared SEO tracker. Edit this file, commit, push.",
   "legend": {
@@ -948,15 +948,21 @@
         "steve": "open",
         "dev": "na"
       },
-      "waitingOn": "Steve (start outreach in December 2026)",
+      "waitingOn": "Steve (start outreach in December 2026; may set up a bot)",
       "verified": "",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Steve: start outreach this month (December 2026) to the TEM/MMS buyer's-guide roundups.",
+      "nextStep": "Steve: start outreach this month (December 2026) to the TEM/MMS buyer's-guide roundups. He may set up a bot to run the outreach.",
       "updates": [
+        {
+          "date": "2026-12-02",
+          "time": "2:56 PM ET",
+          "text": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve reconfirmed #10 is in process and said he may set up a bot to run the outreach. Status stays In progress, owner Steve, outreach target December 2026. Do not mark Completed.",
+          "verified": false
+        },
         {
           "date": "2026-12-02",
           "time": "1:43:23 PM ET",
@@ -1004,7 +1010,7 @@
         "date": "2026-12-02",
         "by": "Steve"
       },
-      "updateText": "Wed 12/2 1:43:23 PM ET: Steve sent an SEO #10 update via the FormSubmit form (message 18870865, thread 96a79722-c175-493a-87eb-706d8e79b450, cc rhalik@tellennium.com). Done = no. His note: \"12/2 in process. Need to start outreach this month.\" Logged as In progress, owner Steve, outreach target December 2026. Do not mark Completed."
+      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve reconfirmed #10 is in process and said he may set up a bot to run the outreach. Status stays In progress, owner Steve, outreach target December 2026. Do not mark Completed."
     },
     {
       "id": "11",
@@ -1452,27 +1458,34 @@
       "action": "Fix redirect chains (49 redirect pages in GSC).",
       "howTo": "1) In GSC > 'Page with redirect' (49 pages), map each chain.\n2) Flatten all A->B->C to a direct A->C redirect.\n3) Resolve the 5 known 404s.\nDone when: no multi-hop redirects remain and 404s are fixed or redirected.",
       "page": "GSC Coverage - 'Page with redirect' (49)",
-      "owner": "Dev",
+      "owner": "Randy",
       "due": "Aug 14",
       "week": "Wk 07 (Aug 11-15)",
       "sheetStatus": "Not started",
       "status": "Waiting",
       "light": "yellow",
       "parties": {
-        "rob": "na",
-        "randy": "na",
-        "steve": "open",
-        "dev": "waiting"
+        "rob": "open",
+        "randy": "waiting",
+        "steve": "done",
+        "dev": "na"
       },
-      "waitingOn": "Steve then Dev",
+      "waitingOn": "Rob (send the redirect worksheet when ready, one item at a time), then Randy",
       "verified": "",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
-        "legacyVercelRevisions": ""
+        "legacyVercelRevisions": "",
+        "redirectWorksheet": "https://tellenniumhuboversightvercel.vercel.app/seo/support/SEO15_redirect_worksheet.csv"
       },
-      "nextStep": "Steve: name the developer; then Dev works the redirect worksheet.",
+      "nextStep": "Rob: send Randy the redirect worksheet when ready, one item at a time. Then Randy looks at the redirects.",
       "updates": [
+        {
+          "date": "2026-12-02",
+          "time": "2:56 PM ET",
+          "text": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Randy will look at the redirects. Owner is now Randy. It is no longer waiting on Steve to name a developer. Next step: Rob sends Randy the redirect worksheet when ready (one item at a time). Worksheet: https://tellenniumhuboversightvercel.vercel.app/seo/support/SEO15_redirect_worksheet.csv. Do not mark Completed.",
+          "verified": false
+        },
         {
           "date": "2026-10-12",
           "time": "",
@@ -1487,10 +1500,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-10-12",
-        "by": "Rob"
+        "date": "2026-12-02",
+        "by": "Steve"
       },
-      "updateText": "#15 Rob asks Steve Wed 10/14 to name the developer."
+      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Randy will look at the redirects. Owner is now Randy. It is no longer waiting on Steve to name a developer. Next step: Rob sends Randy the redirect worksheet when ready (one item at a time). Worksheet: https://tellenniumhuboversightvercel.vercel.app/seo/support/SEO15_redirect_worksheet.csv. Do not mark Completed."
     },
     {
       "id": "16",
@@ -1524,6 +1537,12 @@
       "updates": [
         {
           "date": "2026-12-02",
+          "time": "2:56 PM ET",
+          "text": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve reconfirmed that Randy is the person to build #16, and again said he can supply schema info if Randy needs it. Owner stays Randy. Next step is still Rob sending Randy the schema spec and snippet already on the dashboard. Do not mark Completed.",
+          "verified": false
+        },
+        {
+          "date": "2026-12-02",
           "time": "1:45:57 PM ET",
           "text": "Wed 12/2: Steve sent the same SEO #16 FormSubmit update twice (1:45:57 PM ET, thread 46fcce83-1b3c-47f4-aa5a-d264e9dca1bb, message 18872416; and 1:45:59 PM ET, thread 6b28ef30-aad9-4130-bbf3-331796d353d0, message 18872442; cc rhalik@tellennium.com). Counted as one update. Done = no. His note: \"Randy. LMK if the actual info for the schema is needed.\" Meaning: Steve named Randy as the person to build #16, and offered to supply the actual schema info if needed. Owner is now Randy. It is no longer waiting on Steve to name a developer. Next step: Rob sends Randy the schema spec and snippet already on the dashboard (https://tellenniumhuboversightvercel.vercel.app/seo/support/SEO16_schema_spec.md and https://tellenniumhuboversightvercel.vercel.app/seo/support/SEO16_schema_snippet.md), and confirms the details with Steve if needed. Then Randy builds it. Do not mark Completed.",
           "verified": false
@@ -1545,7 +1564,7 @@
         "date": "2026-12-02",
         "by": "Steve"
       },
-      "updateText": "Wed 12/2: Steve sent the same SEO #16 FormSubmit update twice (1:45:57 PM ET, thread 46fcce83-1b3c-47f4-aa5a-d264e9dca1bb, message 18872416; and 1:45:59 PM ET, thread 6b28ef30-aad9-4130-bbf3-331796d353d0, message 18872442; cc rhalik@tellennium.com). Counted as one update. Done = no. His note: \"Randy. LMK if the actual info for the schema is needed.\" Meaning: Steve named Randy as the person to build #16, and offered to supply the actual schema info if needed. Owner is now Randy. It is no longer waiting on Steve to name a developer. Next step: Rob sends Randy the schema spec and snippet already on the dashboard (https://tellenniumhuboversightvercel.vercel.app/seo/support/SEO16_schema_spec.md and https://tellenniumhuboversightvercel.vercel.app/seo/support/SEO16_schema_snippet.md), and confirms the details with Steve if needed. Then Randy builds it. Do not mark Completed."
+      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve reconfirmed that Randy is the person to build #16, and again said he can supply schema info if Randy needs it. Owner stays Randy. Next step is still Rob sending Randy the schema spec and snippet already on the dashboard. Do not mark Completed."
     },
     {
       "id": "17",
@@ -1869,20 +1888,26 @@
       "status": "Waiting",
       "light": "yellow",
       "parties": {
-        "rob": "done",
-        "randy": "open",
-        "steve": "open",
+        "rob": "open",
+        "randy": "waiting",
+        "steve": "waiting",
         "dev": "waiting"
       },
-      "waitingOn": "Steve",
+      "waitingOn": "Rob (tell Steve which exports), then Steve",
       "verified": "",
       "sheetDiff": "Sheet says In progress; Rob's part is done, waiting on Steve.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Steve: send the Search Console / SEMrush exports; then Randy makes any page fixes.",
+      "nextStep": "Rob: tell Steve which exports are needed (Search Console coverage export for crawled-not-indexed and the page-with-redirect list). Steve sent one in November and will send an updated one on request.",
       "updates": [
+        {
+          "date": "2026-12-02",
+          "time": "2:56 PM ET",
+          "text": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve asked which report we need. He said he sent one in November and will send an updated one on request. Next step: Rob tells Steve which exports (Search Console coverage export for crawled-not-indexed and the page-with-redirect list). Do not mark Completed.",
+          "verified": false
+        },
         {
           "date": "2026-10-15",
           "time": "",
@@ -1915,10 +1940,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-10-13",
-        "by": "Rob"
+        "date": "2026-12-02",
+        "by": "Steve"
       },
-      "updateText": "#19 Rob scheduled check-in note to Steve for Wed 10/14 10:00 AM ET (includes the Search Console / SEMrush exports)"
+      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve asked which report we need. He said he sent one in November and will send an updated one on request. Next step: Rob tells Steve which exports (Search Console coverage export for crawled-not-indexed and the page-with-redirect list). Do not mark Completed."
     },
     {
       "id": "20",
@@ -2153,18 +2178,24 @@
       "parties": {
         "rob": "na",
         "randy": "na",
-        "steve": "waiting",
+        "steve": "open",
         "dev": "na"
       },
-      "waitingOn": "Ed",
+      "waitingOn": "Steve (regroup with Ed), then Ed",
       "verified": "",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Ed: next article with links back to the site (may not point to this page); Steve coordinating, slow.",
+      "nextStep": "Steve: regroup with Ed. Ed's latest pitch last week is not getting much traction, and the PR piece is moving slowly. Steve has a new external link but cannot recall which page it points to.",
       "updates": [
+        {
+          "date": "2026-12-02",
+          "time": "2:56 PM ET",
+          "text": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Ed's latest pitch last week is not getting much traction, the PR piece is moving slowly, and he plans to regroup with Ed soon. He also said he has a new external link but cannot recall which page it points to. Status stays In progress. Do not mark Completed.",
+          "verified": false
+        },
         {
           "date": "2026-10-15",
           "time": "",
@@ -2185,10 +2216,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-10-15",
+        "date": "2026-12-02",
         "by": "Steve"
       },
-      "updateText": "#22 working with Ed on the next article for links back to the site; may not go to this page specifically. In Ed's "
+      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Ed's latest pitch last week is not getting much traction, the PR piece is moving slowly, and he plans to regroup with Ed soon. He also said he has a new external link but cannot recall which page it points to. Status stays In progress. Do not mark Completed."
     },
     {
       "id": "23",
@@ -2206,18 +2237,24 @@
       "parties": {
         "rob": "na",
         "randy": "na",
-        "steve": "waiting",
+        "steve": "open",
         "dev": "na"
       },
-      "waitingOn": "Ed",
+      "waitingOn": "Steve (regroup with Ed), then Ed",
       "verified": "",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Ed: next article with links back to the site (may not point to this page); Steve coordinating, slow.",
+      "nextStep": "Steve: regroup with Ed. Ed's latest pitch last week is not getting much traction, and the PR piece is moving slowly. Steve has a new external link but cannot recall which page it points to.",
       "updates": [
+        {
+          "date": "2026-12-02",
+          "time": "2:56 PM ET",
+          "text": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Ed's latest pitch last week is not getting much traction, the PR piece is moving slowly, and he plans to regroup with Ed soon. He also said he has a new external link but cannot recall which page it points to. Status stays In progress. Do not mark Completed.",
+          "verified": false
+        },
         {
           "date": "2026-10-15",
           "time": "",
@@ -2238,10 +2275,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-10-15",
+        "date": "2026-12-02",
         "by": "Steve"
       },
-      "updateText": "#23 working with Ed on the next article for links back to the site; may not go to this page specifically. In Ed's "
+      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Ed's latest pitch last week is not getting much traction, the PR piece is moving slowly, and he plans to regroup with Ed soon. He also said he has a new external link but cannot recall which page it points to. Status stays In progress. Do not mark Completed."
     },
     {
       "id": "24",
@@ -2254,23 +2291,29 @@
       "due": "Oct 23",
       "week": "Wk 14+ (Oct)",
       "sheetStatus": "Not started",
-      "status": "In progress",
-      "light": "yellow",
+      "status": "On hold",
+      "light": "gray",
       "parties": {
         "rob": "na",
         "randy": "na",
-        "steve": "open",
+        "steve": "hold",
         "dev": "na"
       },
-      "waitingOn": "Steve",
+      "waitingOn": "Steve (perpetual hold)",
       "verified": "",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Steve: follow up with Ed on the Wikipedia draft.",
+      "nextStep": "On hold (perpetual hold per Steve, 12/2 Loom) until there are enough unbiased articles to meet Wikipedia standards.",
       "updates": [
+        {
+          "date": "2026-12-02",
+          "time": "2:56 PM ET",
+          "text": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Wikipedia is on a perpetual hold. Status is now On hold. Do not mark Completed.",
+          "verified": false
+        },
         {
           "date": "2026-10-16",
           "time": "10:31 AM",
@@ -2291,10 +2334,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-10-16",
-        "by": "Meeting 10/16"
+        "date": "2026-12-02",
+        "by": "Steve"
       },
-      "updateText": "#24 Steve to follow up with Ed on the Wikipedia draft."
+      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Wikipedia is on a perpetual hold. Status is now On hold. Do not mark Completed."
     },
     {
       "id": "25",
@@ -2312,18 +2355,24 @@
       "parties": {
         "rob": "na",
         "randy": "na",
-        "steve": "waiting",
+        "steve": "open",
         "dev": "na"
       },
-      "waitingOn": "Ed",
+      "waitingOn": "Steve (regroup with Ed), then Ed",
       "verified": "",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Ed: next article with links back to the site (may not point to this page); Steve coordinating, slow.",
+      "nextStep": "Steve: regroup with Ed. Ed's latest pitch last week is not getting much traction, and the PR piece is moving slowly. Steve has a new external link but cannot recall which page it points to.",
       "updates": [
+        {
+          "date": "2026-12-02",
+          "time": "2:56 PM ET",
+          "text": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Ed's latest pitch last week is not getting much traction, the PR piece is moving slowly, and he plans to regroup with Ed soon. He also said he has a new external link but cannot recall which page it points to. Status stays In progress. Do not mark Completed.",
+          "verified": false
+        },
         {
           "date": "2026-10-15",
           "time": "",
@@ -2338,10 +2387,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-10-15",
+        "date": "2026-12-02",
         "by": "Steve"
       },
-      "updateText": "#25 working with Ed on the next article for links back to the site; may not go to this page specifically. In Ed's "
+      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Ed's latest pitch last week is not getting much traction, the PR piece is moving slowly, and he plans to regroup with Ed soon. He also said he has a new external link but cannot recall which page it points to. Status stays In progress. Do not mark Completed."
     },
     {
       "id": "26",
@@ -2359,18 +2408,24 @@
       "parties": {
         "rob": "na",
         "randy": "na",
-        "steve": "waiting",
+        "steve": "open",
         "dev": "na"
       },
-      "waitingOn": "Ed",
+      "waitingOn": "Steve (regroup with Ed), then Ed",
       "verified": "",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Ed: next article with links back to the site (may not point to this page); Steve coordinating, slow.",
+      "nextStep": "Steve: regroup with Ed. Ed's latest pitch last week is not getting much traction, and the PR piece is moving slowly. Steve has a new external link but cannot recall which page it points to.",
       "updates": [
+        {
+          "date": "2026-12-02",
+          "time": "2:56 PM ET",
+          "text": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Ed's latest pitch last week is not getting much traction, the PR piece is moving slowly, and he plans to regroup with Ed soon. He also said he has a new external link but cannot recall which page it points to. Status stays In progress. Do not mark Completed.",
+          "verified": false
+        },
         {
           "date": "2026-10-15",
           "time": "",
@@ -2385,10 +2440,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-10-15",
+        "date": "2026-12-02",
         "by": "Steve"
       },
-      "updateText": "#26 working with Ed on the next article for links back to the site; may not go to this page specifically. In Ed's "
+      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Ed's latest pitch last week is not getting much traction, the PR piece is moving slowly, and he plans to regroup with Ed soon. He also said he has a new external link but cannot recall which page it points to. Status stays In progress. Do not mark Completed."
     },
     {
       "id": "27",
@@ -2669,7 +2724,7 @@
       "action": "NEW (M5): Stand up the backlink program (roadmap, anchors, monthly cadence).",
       "howTo": "1) Adopt the quarterly cluster roadmap from the Backlink Strategy (Q3 TEM, Q4 SaaS/MMS, Q1 UEM).\n2) Use branded-heavy anchors to dilute the keyword-domain footprint; avoid new exact-match anchors.\n3) Run the monthly backlink check-in: verify links, log to the tracker, confirm next target.\nDone when: the monthly cadence is running and links are logged.",
       "page": "Backlink program (M5 roadmap)",
-      "owner": "Steve / Ed Green",
+      "owner": "Steve",
       "due": "Oct 30",
       "week": "Wk 14+ (Oct)",
       "sheetStatus": "Not started",
@@ -2681,15 +2736,21 @@
         "steve": "open",
         "dev": "na"
       },
-      "waitingOn": "Loganix (more options), then Steve orders",
+      "waitingOn": "Steve",
       "verified": "",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Steve: get Loganix's additional options, then place the order (10/23 transcript: 'waiting on them to get back to me with a few additional options so I can get something ordered'). Steve is out the week of 10/26.",
+      "nextStep": "Steve: start Loganix backlink acquisition this month (December 2026). This is run by Steve, not Ed.",
       "updates": [
+        {
+          "date": "2026-12-02",
+          "time": "2:56 PM ET",
+          "text": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said backlink acquisition through Loganix is starting this month (December 2026), run by Steve, not Ed. Owner is now Steve. Status stays In progress. Do not mark Completed.",
+          "verified": false
+        },
         {
           "date": "2026-10-23",
           "time": "1:30 PM",
@@ -2722,10 +2783,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-10-23",
-        "by": "Transcript check 10/23"
+        "date": "2026-12-02",
+        "by": "Steve"
       },
-      "updateText": "#31 10/23 transcript check (1:30 PM): vendor is Loganix (the transcript says 'Logantics'; Steve's 10/15 update and the 10/16 agenda say Loganix). Steve: 'waiting on them to get back to me with a few additional options so I can get something ordered.'"
+      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said backlink acquisition through Loganix is starting this month (December 2026), run by Steve, not Ed. Owner is now Steve. Status stays In progress. Do not mark Completed."
     },
     {
       "id": "32",
@@ -2734,27 +2795,33 @@
       "action": "NEW: Change the TEM service page schema from TechArticle to WebPage + Service; merge the duplicate FAQPage blocks.",
       "howTo": "1) In Yoast/RankMath for /telecom-expense-management/, set Schema Page Type to WebPage and Article Type to None.\n2) Add Service JSON-LD (serviceType 'Telecom Expense Management Services', provider Tellennium, areaServed US).\n3) The page outputs two FAQPage blocks; keep one that contains all the FAQs.\n4) Validate in Google's Rich Results Test.\nDone when: the page emits WebPage + Service + a single FAQPage, and no TechArticle.",
       "page": "Page: /telecom-expense-management/\nKeyword: telecom expense management services",
-      "owner": "Dev",
+      "owner": "Randy",
       "due": "Oct 16",
       "week": "Wk 14+ (Oct)",
       "sheetStatus": "Not started",
       "status": "Waiting",
       "light": "yellow",
       "parties": {
-        "rob": "na",
-        "randy": "na",
-        "steve": "open",
-        "dev": "waiting"
+        "rob": "open",
+        "randy": "waiting",
+        "steve": "done",
+        "dev": "na"
       },
-      "waitingOn": "Steve then Dev",
+      "waitingOn": "Rob (send the #32 spec after #16), then Randy",
       "verified": "Mon 11/23 ~12:45 PM ET (B Dub WP REST): TEM service page (46835, modified 11/13 3:21 PM ET) yoast_head_json schema still outputs @type TechArticle, not WebPage + Service. Still waiting on Steve then Dev.",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Steve: pass to the developer; Dev updates the service page schema.",
+      "nextStep": "Rob: send Randy the #32 TEM service page schema spec after #16. Steve can supply schema info if Randy needs it.",
       "updates": [
+        {
+          "date": "2026-12-02",
+          "time": "2:56 PM ET",
+          "text": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Randy builds the TEM service page schema, and he can supply schema info if Randy needs it. He noted the #32 Word document already appears to have the information. Owner is now Randy. Next step: Rob sends Randy the #32 spec after #16. Do not mark Completed.",
+          "verified": false
+        },
         {
           "date": "2026-11-23",
           "time": "12:45 PM ET",
@@ -2781,10 +2848,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-11-23",
-        "by": "B Dub (WP REST + WebFetch)"
+        "date": "2026-12-02",
+        "by": "Steve"
       },
-      "updateText": "#32 reset check 11/23 ~12:45 PM ET (B Dub WP REST): 46835 schema still TechArticle. Stays Waiting on Steve then Dev."
+      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Randy builds the TEM service page schema, and he can supply schema info if Randy needs it. He noted the #32 Word document already appears to have the information. Owner is now Randy. Next step: Rob sends Randy the #32 spec after #16. Do not mark Completed."
     },
     {
       "id": "33",
@@ -3170,8 +3237,8 @@
       "note": "Title, meta, and H2 were verified live 10/21 and stay done. The leftover typo was asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: change the first FAQ-list link text 'Telecom Expence Management - Implementation of Outsourced TEM' to 'telecom expense management services' (link target stays the same) on the TEM Guide and the FAQ page."
     }
   ],
-  "lastUpdated": "Wed 12/2 ~1:50 PM ET",
-  "updateNote": "Wed 12/2 1:45:57 PM ET: Steve named Randy as the person to build #16 (two duplicate FormSubmits, counted as one; Done = no). Owner is now Randy. Next step is Rob sending Randy the schema spec and snippet already on the dashboard. Not marked Completed.",
+  "lastUpdated": "Wed 12/2 ~3:02 PM ET",
+  "updateNote": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Logged Steve's updates on #10, #15, #16, #19, #22, #23, #24, #25, #26, #31 and #32. #15 and #32 now have Randy as the builder. #16 reconfirmed Randy. #24 is On hold. #34 was left as is (Rob to confirm whether Steve's \"2027, Randy\" comment was about #34). #6, #12 and #13 were not changed. Nothing marked Completed.",
   "seoPipeline": {
     "title": "SEO Pipeline",
     "subtitle": "Top three focus for full green close this week.",
@@ -3258,6 +3325,11 @@
   },
   "banner": "Updates log backfilled for all 36 items, Oct 13, 2026",
   "systemUpdates": [
+    {
+      "date": "2026-12-02",
+      "time": "2:56 PM ET",
+      "text": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Logged Steve's updates on #10, #15, #16, #19, #22, #23, #24, #25, #26, #31 and #32. #15 and #32 now have Randy as the builder. #16 reconfirmed Randy. #24 is On hold. #34 was left as is (Rob to confirm whether Steve's \"2027, Randy\" comment was about #34). #6, #12 and #13 were not changed. Nothing marked Completed."
+    },
     {
       "date": "2026-12-02",
       "time": "1:45:57 PM ET",
