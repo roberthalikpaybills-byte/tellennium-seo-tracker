@@ -97,14 +97,14 @@
         "steve": "na",
         "dev": "na"
       },
-      "waitingOn": "Randy",
+      "waitingOn": "Rob",
       "verified": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID23 went live 11/30 5:53 PM ET as a NEW post 53445 at https://tellennium.com/mms-vs-mdm-whats-the-difference/ (title MMS vs MDM: What's the Difference?), not at the old address as planned. Old post 25784 is still live at https://tellennium.com/managed-mobility-services-mms-vs-mobile-device-management-mdm-whats-the-difference/ with its 2023 text and old title (last modified 10/14 2:13 PM ET), so two MMS vs MDM pages now compete. Post 25865 (the MMS vs TEM page, Part 2) is no longer public: REST by ID returns 401, slug managed-mobility-services-vs-telecom-expense-management-whats-the-difference returns [], and that URL returns 404 (WebFetch). Its 12/1 ~12:15 PM ET check still found it public. Needs Rob's decision, then a Randy note.",
       "sheetDiff": "Sheet says Done; dashboard shows Follow up (follow-up still open).",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": "https://seoid2cannibal.vercel.app/"
       },
-      "nextStep": "Waiting on Randy for the two asks in R-014 (sent 12/2 1:16:06 PM ET): redirect old post 25784 to post 53445, and bring back the MMS vs TEM page at the same address. Then B Dub verifies live and updates the keyword map per KEYWORD_MAP_FOLLOWUPS.md before Rob reviews #2.",
+      "nextStep": "Ready for Rob to mark Completed. R-014 done: both old MMS addresses (posts 25784 and 25865) redirect to /mms-vs-mdm-whats-the-difference/, verified by Rob 12/2 3:50 PM ET.",
       "updates": [
         {
           "date": "2026-12-02",
