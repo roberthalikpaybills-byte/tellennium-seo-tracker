@@ -1520,12 +1520,12 @@
       "status": "Waiting",
       "light": "yellow",
       "parties": {
-        "rob": "open",
-        "randy": "waiting",
-        "steve": "done",
+        "rob": "done",
+        "randy": "partial",
+        "steve": "na",
         "dev": "na"
       },
-      "waitingOn": "Rob (send Randy the schema spec), then Randy",
+      "waitingOn": "Randy",
       "verified": "",
       "sheetDiff": "",
       "links": {
@@ -1534,7 +1534,7 @@
         "schemaSpec": "https://tellenniumhuboversightvercel.vercel.app/seo/support/SEO16_schema_spec.md",
         "schemaSnippet": "https://tellenniumhuboversightvercel.vercel.app/seo/support/SEO16_schema_snippet.md"
       },
-      "nextStep": "Rob: send Randy the schema spec and snippet already on the dashboard; confirm the details with Steve if needed. Then Randy builds it.",
+      "nextStep": "Randy: apply the #16 Yoast schema settings (spec and snippet on the hub) and send a Rich Results Test screenshot of the homepage. Rob sent 12/3 ~2:10 PM ET. Next for Rob after #16 lands: #15 worksheet, then #32 spec.",
       "updates": [
         {
           "date": "2026-12-02",
@@ -1562,10 +1562,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-02",
-        "by": "Steve"
+        "date": "2026-12-03",
+        "by": "B Dub"
       },
-      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve reconfirmed that Randy is the person to build #16, and again said he can supply schema info if Randy needs it. Owner stays Randy. Next step is still Rob sending Randy the schema spec and snippet already on the dashboard. Do not mark Completed."
+      "updateText": "Thu 12/3 ~2:10 PM ET: Rob emailed Randy the #16 schema spec and snippet links (Rob in chat 2:10 PM ET). Ball with Randy."
     },
     {
       "id": "17",
