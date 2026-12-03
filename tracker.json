@@ -467,22 +467,22 @@
       "due": "Jul 25",
       "week": "Wk 04 (Jul 21-25)",
       "sheetStatus": "Done",
-      "status": "Follow up",
-      "light": "yellow",
+      "status": "Completed",
+      "light": "green",
       "parties": {
         "rob": "done",
         "randy": "done",
         "steve": "na",
         "dev": "na"
       },
-      "waitingOn": "Rob",
-      "verified": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID8 post 53245 last modified 11/24 7:37 AM ET; pages unchanged since the 11/30 evening recheck. Ready for Rob to mark Completed.",
+      "waitingOn": "",
+      "verified": "2026-12-03: Rob checked the ID8 byline live ~1:55 PM ET (B Dub schema check 12/2 12:17 PM ET); Rob approved Completed 1:55 PM ET",
       "sheetDiff": "Sheet says Done; dashboard shows Follow up, verified live, waiting on Rob to mark Completed.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": "https://seoid6articleschemaimplementationgu.vercel.app/"
       },
-      "nextStep": "Ready for Rob to mark Completed.",
+      "nextStep": "Done. Rob approved Completed Thu 12/3 1:55 PM ET.",
       "updates": [
         {
           "date": "2026-12-02",
@@ -589,11 +589,11 @@
       ],
       "note": "ID8 author fix verified live (rechecked 11/25 about 11:40 AM ET). Ready for Rob to mark Completed.",
       "lastUpdate": {
-        "date": "2026-12-02",
-        "by": "B Dub"
+        "date": "2026-12-03",
+        "by": "Rob"
       },
-      "updateText": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): ID8 post 53245 last modified 11/24 7:37 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
-      "doneNote": "Randy's part reported done 10/29. Verified: Article schema with a named author on 294 of the 300 newest posts."
+      "updateText": "Thu 12/3 1:55 PM ET: Rob marked #6 Completed after checking the ID8 byline shows Rob Halik.",
+      "doneNote": "Randy's template part done 10/29 (Article schema with named author on 294 of 300 newest posts). ID8 (post 53245) author fixed to Rob Halik, B Dub verified schema and byline live 11/25 and 12/2. Rob checked the byline on the live page 12/3 ~1:55 PM ET and approved Completed."
     },
     {
       "id": "7",
