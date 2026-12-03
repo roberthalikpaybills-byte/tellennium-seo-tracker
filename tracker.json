@@ -1882,26 +1882,26 @@
       "action": "Investigate and resolve the 399 crawled-not-indexed pages.",
       "howTo": "Dev + Rob export GSC 'Crawled - currently not indexed' (399). Triage each:\n• consolidate near-duplicate/thin pages into the cluster owner (301)\n• improve genuinely valuable pages\n• remove dead weight\nRoot cause is cannibalization/thin content, so coordinate with the cluster work (actions 1-3, 9, 17).\nDone when: index rate rises from 42% and the not-indexed count is trending down.",
       "page": "GSC Coverage - 'Crawled, currently not indexed' (399)",
-      "owner": "Dev + Rob",
+      "owner": "Steve",
       "due": "Sep 25",
       "week": "Wk 13 (Sep 22-26)",
       "sheetStatus": "In progress",
       "status": "Waiting",
       "light": "yellow",
       "parties": {
-        "rob": "open",
-        "randy": "waiting",
-        "steve": "waiting",
-        "dev": "waiting"
+        "rob": "done",
+        "randy": "na",
+        "steve": "partial",
+        "dev": "na"
       },
-      "waitingOn": "Rob (tell Steve which exports), then Steve",
+      "waitingOn": "Steve",
       "verified": "",
       "sheetDiff": "Sheet says In progress; Rob's part is done, waiting on Steve.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Rob: tell Steve which exports are needed (Search Console coverage export for crawled-not-indexed and the page-with-redirect list). Steve sent one in November and will send an updated one on request.",
+      "nextStep": "Steve: send the two Search Console exports (Crawled - currently not indexed; Page with redirect). Rob asked 12/3 2:09 PM ET. Then Rob and B Dub sort fix / redirect / leave.",
       "updates": [
         {
           "date": "2026-12-02",
@@ -1941,10 +1941,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-02",
-        "by": "Steve"
+        "date": "2026-12-03",
+        "by": "B Dub"
       },
-      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve asked which report we need. He said he sent one in November and will send an updated one on request. Next step: Rob tells Steve which exports (Search Console coverage export for crawled-not-indexed and the page-with-redirect list). Do not mark Completed."
+      "updateText": "Thu 12/3 2:09 PM ET: Rob emailed Steve (subject Search Console exports for #19; bcc B Dub, message 19561495) asking for the two exports. Ball with Steve."
     },
     {
       "id": "20",
