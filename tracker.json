@@ -1,5 +1,5 @@
 {
-  "updated": "Thu 12/3 ~12:05 PM ET",
+  "updated": "Thu 12/3 ~4:39 PM ET",
   "title": "Tellennium SEO Action Tracker",
   "about": "Single source for the shared SEO tracker. Edit this file, commit, push.",
   "legend": {
@@ -2874,7 +2874,7 @@
         "dev": "na"
       },
       "waitingOn": "Randy",
-      "verified": "Mon 11/30 ~6:20 PM ET (B Dub WP REST + live page, page 46835, modified 11/24 9:14 AM ET): rows 1, 3, 4, 5, and 8 match the 11/23 asked wording. Rows 6 and 7 are incomplete (new copy and links are in, old heading/list/closing text still on the page). Row 2 heading and row 9 image alt do not match the asked wording. FAQ hold is still in place. Remaining gaps with Randy.",
+      "verified": "Thu 12/3 ~4:39 PM ET (B Dub WP REST, UTC converted to ET, page 46835, modified 12/3 4:28:55 PM ET): rows 1, 3, 4, 5, 7, 8, and 9 match the asked wording. Rows 2 and 6 are incomplete (row 2 heading is still 'What Makes Our TEM Services Different'; row 6 old heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' was not removed). FAQ hold is still in place. Remaining gaps with Randy.",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
@@ -2882,8 +2882,20 @@
         "sent": "/sent/2026-10-21-randy/",
         "sentLabel": "Sent to Randy 10/21"
       },
-      "nextStep": "Randy: finish the remaining #33 copy edits on https://tellennium.com/telecom-expense-management/ (row 2 heading, remove the row 6 heading, rename the row 7 heading and remove the leftover list and closing paragraph, and change the row 9 image alt). Hold the FAQ answer 'What expenses does the TEM platform manage?' until SEO #32.",
+      "nextStep": "Randy: finish the remaining #33 copy edits on https://tellennium.com/telecom-expense-management/ (change the row 2 heading to 'What Makes Our Telecom Expense Management Services Different', and remove the row 6 heading 'How TEM Fits Within Your Broader Expense Management Ecosystem'). Hold the FAQ answer 'What expenses does the TEM platform manage?' until SEO #32.",
       "updates": [
+        {
+          "date": "2026-12-03",
+          "time": "4:39 PM ET",
+          "text": "Thu 12/3 ~4:39 PM ET (B Dub WP REST, UTC converted to ET): TEM service page 46835 last modified 12/3 4:28:55 PM ET. Randy's 4:33:01 PM ET reported Done (plus a duplicate at 4:34:11 PM ET) is only partly true. Remaining gaps: row 2 heading is still 'What Makes Our TEM Services Different', not 'What Makes Our Telecom Expense Management Services Different'; row 6 new line and both links are live, but the old heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' was not removed. Done as asked on this pass: row 7 heading is now 'ServiceNow® Integration', and the 'What This Means For You' list and 'Scale seamlessly...' closing paragraph are gone; row 9 image alt is now 'How our telecom expense management services fix enterprise telecom billing problems.' Still in place from earlier: rows 1, 3, 4, 5, and 8. The FAQ answer 'What expenses does the TEM platform manage?' was correctly left as-is. Status stays Follow up (yellow), waiting on Randy.",
+          "verified": true
+        },
+        {
+          "date": "2026-12-03",
+          "time": "4:33:01 PM ET",
+          "text": "Thu 12/3 4:33:01 PM ET: Randy submitted the SEO tracker form marking #33 Done (TEM service page copy realignment). FormSubmit email to bdub@mail.grokbot.com, message 19643165, cc Rob. A second identical form arrived at 4:34:11 PM ET (message 19643528). Counted as one update. Done = yes.",
+          "verified": false
+        },
         {
           "date": "2026-12-02",
           "time": "12:17 PM ET",
@@ -2953,10 +2965,10 @@
       ],
       "note": "Asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: nine Current/New copy edits on the TEM service page (same nine from the 10/21 notes). FAQ answer 'What expenses does the TEM platform manage?' held until #32.",
       "lastUpdate": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "by": "B Dub"
       },
-      "updateText": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM service page 46835 still last modified 11/24 9:14 AM ET, so the remaining #33 gaps from the 11/30 recheck are still open (row 2 heading, row 6 old heading, row 7 heading plus leftover list and closing paragraph, row 9 image alt). FAQ hold still in place. Waiting on Randy."
+      "updateText": "Thu 12/3 ~4:39 PM ET (B Dub WP REST, UTC converted to ET): TEM service page 46835 last modified 12/3 4:28:55 PM ET. Randy's 4:33:01 PM ET reported Done (plus a duplicate at 4:34:11 PM ET) is only partly true. Remaining gaps: row 2 heading is still 'What Makes Our TEM Services Different', not 'What Makes Our Telecom Expense Management Services Different'; row 6 new line and both links are live, but the old heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' was not removed. Done as asked on this pass: row 7 heading is now 'ServiceNow® Integration', and the 'What This Means For You' list and 'Scale seamlessly...' closing paragraph are gone; row 9 image alt is now 'How our telecom expense management services fix enterprise telecom billing problems.' Still in place from earlier: rows 1, 3, 4, 5, and 8. The FAQ answer 'What expenses does the TEM platform manage?' was correctly left as-is. Status stays Follow up (yellow), waiting on Randy."
     },
     {
       "id": "34",
