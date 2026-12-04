@@ -1,5 +1,5 @@
 {
-  "updated": "Thu 12/3 ~5:01 PM ET",
+  "updated": "Fri 12/4 ~9:10 AM ET",
   "title": "Tellennium SEO Action Tracker",
   "about": "Single source for the shared SEO tracker. Edit this file, commit, push.",
   "legend": {
@@ -1966,7 +1966,10 @@
         "dev": "na"
       },
       "waitingOn": "Randy",
-      "verified": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): still no page or post at slug managed-telecom-services, and no ID25 post among the newest posts (newest are 53445 and 53421). ID25 (Managed Telecom Services blog) was sent 11/5, with a go-ahead follow-up to Randy 12/1 4:01 PM ET; still Sent (pending publish).",
+      "verified": {
+        "date": "2026-12-04",
+        "by": "B Dub"
+      },
       "sheetDiff": "Sheet says In progress; Rob's part is done, waiting on Randy.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1790797144264&OR=EXCEL%2DWEB%2EBODY%2ENT&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
@@ -2071,11 +2074,8 @@
           "verified": true
         }
       ],
-      "lastUpdate": {
-        "date": "2026-12-02",
-        "by": "B Dub"
-      },
-      "updateText": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): still no page or post at slug managed-telecom-services, and no ID25 post among the newest posts (newest are 53445 and 53421). ID25 (Managed Telecom Services blog) was sent 11/5, with a go-ahead follow-up to Randy 12/1 4:01 PM ET; still Sent (pending publish)."
+      "lastUpdate": "Fri 12/4 ~9:10 AM ET",
+      "updateText": "Fri 12/4 ~9:10 AM ET (B Dub, WP REST): the ID25 blog is live at post 53524. This item is the dedicated page; status is left for Rob to confirm. Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): still no page or post at slug managed-telecom-services, and no ID25 post among the newest posts (newest are 53445 and 53421). ID25 (Managed Telecom Services blog) was sent 11/5, with a go-ahead follow-up to Randy 12/1 4:01 PM ET; still Sent (pending publish)."
     },
     {
       "id": "21",
