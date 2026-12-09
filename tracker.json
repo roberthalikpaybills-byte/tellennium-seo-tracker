@@ -2904,7 +2904,7 @@
         "dev": "na"
       },
       "waitingOn": "Completed (verified live 12/9)",
-      "verified": "2026-12-09: all nine #33 rows verified live (page 46835 modified 12/9 2:27:50 PM ET). Duplicated intro paragraph under the row 2 heading noted, outside the nine rows.",
+      "verified": "2026-12-09: all nine #33 rows verified live (page 46835 modified 12/9 2:27:50 PM ET). Duplicated intro paragraph under the row 2 heading noted, outside the nine rows. Wed 12/9 6:37 PM ET: Randy replied to 'SEO 33 Clarification' that both leftover repeats are done. B Dub verified live (page 46835 modified 12/9 6:33 PM ET): the 'Our commitment includes:' block and the 'While other TEM vendors and TEM companies juggle multiple systems' sentence each appear once. TEM page cleanup is fully closed.",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
@@ -2912,8 +2912,14 @@
         "sent": "/sent/2026-10-21-randy/",
         "sentLabel": "Sent to Randy 10/21"
       },
-      "nextStep": "Completed: all nine #33 copy edits verified live 12/9. Optional: look at the duplicated intro paragraph.",
+      "nextStep": "Completed: all nine #33 edits and the two leftover repeats verified live 12/9. Nothing left.",
       "updates": [
+        {
+          "date": "2026-12-09",
+          "time": "6:47 PM",
+          "text": "Wed 12/9 6:37 PM ET: Randy replied to 'SEO 33 Clarification' that both leftover repeats are done. B Dub verified live (page 46835 modified 12/9 6:33 PM ET): the 'Our commitment includes:' block and the 'While other TEM vendors and TEM companies juggle multiple systems' sentence each appear once. TEM page cleanup is fully closed.",
+          "verified": true
+        },
         {
           "date": "2026-12-09",
           "time": "6:08 PM ET",
@@ -3022,7 +3028,7 @@
         "date": "2026-12-09",
         "by": "B Dub"
       },
-      "updateText": "Wed 12/9 about 4:40 PM ET (B Dub, WordPress REST content plus a fresh page load in real Chrome): TEM service page 46835 was modified today at 2:27:50 PM ET (site time, same as GMT). All nine #33 rows now match the 10/21 and 11/23 spec. Row 2 heading is now 'What Makes Our Telecom Expense Management Services Different'. The duplicate heading 'How Our Telecom Expense Management Services Improve Visibility and Control' is gone, so it appears once. The row 6 heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' is gone and the one line 'The same MoT® platform also covers SaaS license management and utility expense management...' stays, with both links. Rows 1, 3, 4, 5, 7, 8 and 9 still match. One leftover outside the nine rows: the paragraph 'While other TEM vendors and TEM companies juggle multiple systems...' appears twice in a row under the row 2 heading (the second copy sat under the removed duplicate heading). The image between them has alt text 'What Makes Our TEM Services Different'. Note: the first page load without a cache-busting address still served the old copy from before today's edit. Marked Completed (verified live). The FAQ answer hold for #32 is unchanged."
+      "updateText": "Wed 12/9 6:37 PM ET: Randy replied to 'SEO 33 Clarification' that both leftover repeats are done. B Dub verified live (page 46835 modified 12/9 6:33 PM ET): the 'Our commitment includes:' block and the 'While other TEM vendors and TEM companies juggle multiple systems' sentence each appear once. TEM page cleanup is fully closed."
     },
     {
       "id": "34",
