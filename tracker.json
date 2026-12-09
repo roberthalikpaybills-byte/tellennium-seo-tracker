@@ -3207,6 +3207,12 @@
       "updates": [
         {
           "date": "2026-12-09",
+          "time": "6:32 PM ET",
+          "text": "Wed 12/9 6:32 PM ET: Rob emailed Randy Nickless, subject 'SEO Id 36 Clarification: Fix Misspellings', with the PDF 36_Randy_Fix.pdf (/workspace/seo-project/randy-notes/36-cleanup/36_Randy_Fix.pdf) and two screenshots attached, logged under Randy request R-011. The email asks Randy to change 'Expence' to 'Expense' in the link 'Telecom Expence Management Services'. That link is in the last FAQ answer, 'What is a Telecom Expense Management System?', on two pages: the TEM Guide (https://tellennium.com/your-guide-to-telecom-expense-management/) and the TEM FAQ (https://tellennium.com/telecom-expense-management-tem-faq/). The email also notes that the #36 title, meta description and heading changes are already live. Parts 1 to 3 (title, meta, H2) are verified live; only the Expence link on the two pages is left. Status stays Follow up (yellow), waiting on Randy.",
+          "verified": false
+        },
+        {
+          "date": "2026-12-09",
           "time": "4:40 PM ET",
           "text": "Wed 12/9 about 4:40 PM ET (B Dub, WordPress REST content plus fresh page loads): NOT fixed. TEM Guide post 27665 still last modified 12/3 4:54:38 PM ET and TEM FAQ post 42791 still last modified 11/24 11:05:51 AM ET. Both still have the link text 'Telecom Expence Management Services' (with the arrow symbol in front) pointing to https://tellennium.com/telecom-expense-management/. The Guide also has a separate correct link 'Telecom expense management services' earlier on the page. Status stays Follow up (yellow), waiting on Randy.",
           "verified": true
