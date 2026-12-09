@@ -1300,6 +1300,12 @@
       "nextStep": "Done. Rob approved Completed Thu 12/3 2:01 PM ET.",
       "updates": [
         {
+          "date": "2026-12-09",
+          "time": "12:50 PM ET",
+          "text": "Wed 12/9 about 12:50 PM ET (B Dub, real Chrome): post-publish recheck. The line 'Ready to run the comparison?' with the TEM Solution Evaluation Framework PDF link is live in the body (the PDF returns HTTP 200). The TEM Guide (post 27665) and the TEM service page (page 46835) both link to Solutions Compared. This corrects an earlier note that said the PDF line and the inbound links were missing. Still open: a typo in the section 'What Feature Lists and Vendor Demonstrations May Not Reveal': '(e.g., MoT at Tellennium )can display' has a stray space before the parenthesis and no space after it. Keyword map: the owner of 'telecom expense management solutions' is still the TEM Guide; whether to move it to this article is Rob's decision (pending, not changed). #13 stays Completed.",
+          "verified": true
+        },
+        {
           "date": "2026-12-02",
           "time": "12:17 PM ET",
           "text": "Wed 12/2 ~12:17 PM ET (B Dub WP REST + WebFetch, UTC converted to ET): TEM Guide post 27665 last modified 11/24 11:08 AM ET and TEM service page 46835 last modified 11/24 9:14 AM ET, so the change verified live 11/30 ~6:20 PM ET is unchanged. Still ready for Rob to mark Completed (joint check with Rob 12/2 2 PM ET).",
@@ -1349,10 +1355,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-03",
-        "by": "Rob"
+        "date": "2026-12-09",
+        "by": "B Dub"
       },
-      "updateText": "Thu 12/3 2:01 PM ET: Rob marked #13 Completed.",
+      "updateText": "Wed 12/9 about 12:50 PM ET (B Dub, real Chrome): post-publish recheck. The line 'Ready to run the comparison?' with the TEM Solution Evaluation Framework PDF link is live in the body (the PDF returns HTTP 200). The TEM Guide (post 27665) and the TEM service page (page 46835) both link to Solutions Compared. This corrects an earlier note that said the PDF line and the inbound links were missing. Still open: a typo in the section 'What Feature Lists and Vendor Demonstrations May Not Reveal': '(e.g., MoT at Tellennium )can display' has a stray space before the parenthesis and no space after it. Keyword map: the owner of 'telecom expense management solutions' is still the TEM Guide; whether to move it to this article is Rob's decision (pending, not changed). #13 stays Completed.",
       "note": "Solutions Compared inbound links verified live (rechecked 11/25 about 11:40 AM ET). Ready for Rob to mark Completed.",
       "doneNote": "TEM Solutions Compared live; Randy added in-text links from the TEM Guide (post 27665) and TEM service page (post 46835) 11/24 (B Dub verified 11/25 and 12/2). Rob approved Completed 12/3 2:01 PM ET."
     },
@@ -1802,8 +1808,8 @@
       "due": "Sep 18",
       "week": "Wk 12 (Sep 15-19)",
       "sheetStatus": "In progress",
-      "status": "Waiting",
-      "light": "yellow",
+      "status": "Rob/B Dub review for final complete",
+      "light": "vgreen",
       "parties": {
         "rob": "done",
         "randy": "done",
@@ -1811,14 +1817,20 @@
         "dev": "waiting"
       },
       "waitingOn": "Rob",
-      "verified": "Fri 12/4 ~10:35 AM ET (B Dub WP REST): ID26 post 53493 and the TEM service page both link to /estimate-your-companys-cost-savings/. Calculator page 14968 last modified 11/12 2:51:52 PM ET; interactive tool not click-tested. Candidate for Rob review. Not Completed.",
+      "verified": "Wed 12/9 about 12:50 PM ET (B Dub, real Chrome): calculator page 14968 loads and its three inputs accept values (test: monthly spend, invoices per month, mobile devices). Clicking Next moves to the results step, which asks for first name, last name and work email before showing the estimate. Not submitted, so the final result was not seen. Light green: Rob/B Dub review for final complete.",
       "sheetDiff": "Sheet says In progress; Rob's part is done, waiting on Randy.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1790797144264&OR=EXCEL%2DWEB%2EBODY%2ENT&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": "https://seo-item-18.vercel.app/"
       },
-      "nextStep": "Rob: confirm the live calculator at /estimate-your-companys-cost-savings/ works, and that the links from the TEM cost article and the TEM service page are enough. Then mark #18 Completed if you are happy.",
+      "nextStep": "Rob: run one estimate with a throwaway email to see the result. Then mark #18 Completed.",
       "updates": [
+        {
+          "date": "2026-12-09",
+          "time": "12:50 PM ET",
+          "text": "Wed 12/9 about 12:50 PM ET (B Dub, real Chrome on https://tellennium.com/estimate-your-companys-cost-savings/): the calculator accepts the three inputs and Next advances to a contact step (first name, last name, work email) that gates the results. Not submitted, so no lead was created and the result screen was not seen. Status moved from Waiting (yellow) to Rob/B Dub review for final complete (light green). Rob runs one estimate with a throwaway email; then it can be Completed. The ID26 cost article and the TEM service page already link to the calculator.",
+          "verified": true
+        },
         {
           "date": "2026-12-04",
           "time": "10:35 AM ET",
@@ -1875,10 +1887,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-04",
+        "date": "2026-12-09",
         "by": "B Dub"
       },
-      "updateText": "Fri 12/4 ~10:35 AM ET (B Dub WP REST, UTC converted to ET): the ID26 TEM cost refresh is live as post 53493 (published 12/3 12:22:00 PM ET, modified 3:26:06 PM ET) at /how-much-will-a-telecom-expense-management-service-cost/. It links 'estimate your company's cost savings' to https://tellennium.com/estimate-your-companys-cost-savings/. The TEM service page (46835) also links 'Calculate your potential ROI' / 'Calculate ROI' to the same calculator page. The calculator page itself (page 14968) is still live and was last modified 11/12 2:51:52 PM ET; this pass did not click-test the interactive tool (WordPress content.rendered has no form). Randy's step to publish the ID26 refresh is done (R-005 already verified live this morning). Candidate for Rob's review: confirm the calculator works, then mark #18 Completed if you are happy. Not marked Completed.",
+      "updateText": "Wed 12/9 about 12:50 PM ET (B Dub, real Chrome on https://tellennium.com/estimate-your-companys-cost-savings/): the calculator accepts the three inputs and Next advances to a contact step (first name, last name, work email) that gates the results. Not submitted, so no lead was created and the result screen was not seen. Status moved from Waiting (yellow) to Rob/B Dub review for final complete (light green). Rob runs one estimate with a throwaway email; then it can be Completed. The ID26 cost article and the TEM service page already link to the calculator.",
       "sent": "/sent/2026-12-01-randy/"
     },
     {
@@ -1972,7 +1984,7 @@
         "dev": "na"
       },
       "waitingOn": "Randy",
-      "verified": "Fri 12/4 ~10:35 AM ET (B Dub WP REST): no post or page at slug managed-telecom-services. ID25 blog post 53524 is live at a different address. #20 remains the dedicated page, waiting on Randy.",
+      "verified": "Wed 12/9 about 12:50 PM ET (B Dub WP REST): still no post or page at slug managed-telecom-services. The ID25 blog post 53524 is live at a different address. #20 remains the dedicated page, waiting on Randy.",
       "sheetDiff": "Sheet says In progress; Rob's part is done, waiting on Randy.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1790797144264&OR=EXCEL%2DWEB%2EBODY%2ENT&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
@@ -1980,6 +1992,12 @@
       },
       "nextStep": "Randy: build the dedicated /managed-telecom-services/ page from the SEO Item 20 copy; then B Dub checks live. The ID25 blog (post 53524) is already live at a different address and does not close this item.",
       "updates": [
+        {
+          "date": "2026-12-09",
+          "time": "12:50 PM ET",
+          "text": "Wed 12/9 about 12:50 PM ET (B Dub WP REST): still no post or page at slug managed-telecom-services (slug search returned none). ID25 (post 53524) was edited Tue 12/8 4:40 PM ET and now shows the section 'Who Needs Managed Telecom Services, and Who May Not?' twice (see new Randy item R-015). That is a separate content issue and does not change #20. #20 stays Waiting on Randy to build the dedicated page.",
+          "verified": true
+        },
         {
           "date": "2026-12-04",
           "time": "10:35 AM ET",
@@ -2084,10 +2102,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-04",
+        "date": "2026-12-09",
         "by": "B Dub"
       },
-      "updateText": "Fri 12/4 ~10:35 AM ET (B Dub WP REST, UTC converted to ET): the dedicated /managed-telecom-services/ page is still missing (slug search on posts and pages returned none). The ID25 blog is a different URL and is still live as post 53524 (/managed-telecom-services-what-they-cover-and-who-needs-them/, published 12/3 3:20:38 PM ET). #20 stays Waiting on Randy to build the dedicated page from the SEO Item 20 copy. It is not a Completed candidate on the strength of the ID25 blog alone. Earlier 9:10 AM ET note: ID25 going live was logged; this recheck confirms the dedicated page is still not there."
+      "updateText": "Wed 12/9 about 12:50 PM ET (B Dub WP REST): still no post or page at slug managed-telecom-services (slug search returned none). ID25 (post 53524) was edited Tue 12/8 4:40 PM ET and now shows the section 'Who Needs Managed Telecom Services, and Who May Not?' twice (see new Randy item R-015). That is a separate content issue and does not change #20. #20 stays Waiting on Randy to build the dedicated page."
     },
     {
       "id": "21",
@@ -2877,16 +2895,16 @@
       "due": "Oct 23",
       "week": "Wk 14+ (Oct)",
       "sheetStatus": "Not started",
-      "status": "Follow up",
-      "light": "yellow",
+      "status": "Completed",
+      "light": "green",
       "parties": {
         "rob": "done",
-        "randy": "open",
+        "randy": "done",
         "steve": "na",
         "dev": "na"
       },
-      "waitingOn": "Randy",
-      "verified": "Fri 12/4 ~10:35 AM ET (B Dub WP REST, page 46835 still modified 12/3 4:28:55 PM ET): rows 1, 3, 4, 5, 7, 8 and 9 still match. Rows 2 and 6 still incomplete. FAQ hold still in place. Remaining gaps with Randy.",
+      "waitingOn": "Completed (verified live 12/9)",
+      "verified": "2026-12-09: all nine #33 rows verified live (page 46835 modified 12/9 2:27:50 PM ET). Duplicated intro paragraph under the row 2 heading noted, outside the nine rows.",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
@@ -2894,8 +2912,26 @@
         "sent": "/sent/2026-10-21-randy/",
         "sentLabel": "Sent to Randy 10/21"
       },
-      "nextStep": "Randy: finish the remaining #33 copy edits on https://tellennium.com/telecom-expense-management/ (change the row 2 heading to 'What Makes Our Telecom Expense Management Services Different', and remove the row 6 heading 'How TEM Fits Within Your Broader Expense Management Ecosystem'). Hold the FAQ answer 'What expenses does the TEM platform manage?' until SEO #32.",
+      "nextStep": "Completed: all nine #33 copy edits verified live 12/9. Optional: look at the duplicated intro paragraph.",
       "updates": [
+        {
+          "date": "2026-12-09",
+          "time": "6:08 PM ET",
+          "text": "Wed 12/9 6:08 PM ET: Rob emailed Randy Nickless (subject 'SEO 33 Clarification') with the PDF 33_Randy_Cleanup.pdf, logged as Randy request R-016, 'TEM page duplicate cleanup (follow-up to SEO #33)', Sent, waiting on Randy. It thanks Randy for the nine #33 edits and asks him to delete two leftover repeats on the TEM page: the second 'Our commitment includes:' block and the second copy of the sentence 'While other TEM vendors and TEM companies juggle multiple systems...'.",
+          "verified": false
+        },
+        {
+          "date": "2026-12-09",
+          "time": "4:40 PM ET",
+          "text": "Wed 12/9 about 4:40 PM ET (B Dub, WordPress REST content plus a fresh page load in real Chrome): TEM service page 46835 was modified today at 2:27:50 PM ET (site time, same as GMT). All nine #33 rows now match the 10/21 and 11/23 spec. Row 2 heading is now 'What Makes Our Telecom Expense Management Services Different'. The duplicate heading 'How Our Telecom Expense Management Services Improve Visibility and Control' is gone, so it appears once. The row 6 heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' is gone and the one line 'The same MoT® platform also covers SaaS license management and utility expense management...' stays, with both links. Rows 1, 3, 4, 5, 7, 8 and 9 still match. One leftover outside the nine rows: the paragraph 'While other TEM vendors and TEM companies juggle multiple systems...' appears twice in a row under the row 2 heading (the second copy sat under the removed duplicate heading). The image between them has alt text 'What Makes Our TEM Services Different'. Note: the first page load without a cache-busting address still served the old copy from before today's edit. Marked Completed (verified live). The FAQ answer hold for #32 is unchanged.",
+          "verified": true
+        },
+        {
+          "date": "2026-12-09",
+          "time": "12:50 PM ET",
+          "text": "Wed 12/9 about 12:50 PM ET (B Dub, real Chrome): TEM service page 46835 was last modified Tue 12/8 at 1:45:03 PM ET. That edit did not close the remaining gaps: row 2 heading is still 'What Makes Our TEM Services Different' (asked: 'What Makes Our Telecom Expense Management Services Different'), and the row 6 heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' is still above the new line 'The same MoT(R) platform also covers SaaS license management...'. The row 3 heading 'How Our Telecom Expense Management Services Improve Visibility and Control' appears twice on the page. Rows 1, 3, 4, 5, 7, 8 and 9 still match. Status stays Follow up (yellow), waiting on Randy.",
+          "verified": true
+        },
         {
           "date": "2026-12-04",
           "time": "10:35 AM ET",
@@ -2983,10 +3019,10 @@
       ],
       "note": "Asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: nine Current/New copy edits on the TEM service page (same nine from the 10/21 notes). FAQ answer 'What expenses does the TEM platform manage?' held until #32.",
       "lastUpdate": {
-        "date": "2026-12-04",
+        "date": "2026-12-09",
         "by": "B Dub"
       },
-      "updateText": "Fri 12/4 ~10:35 AM ET (B Dub WP REST, UTC converted to ET): TEM service page 46835 still last modified 12/3 4:28:55 PM ET, so the remaining #33 gaps from the 12/3 4:39 PM ET check are still open (row 2 heading is still 'What Makes Our TEM Services Different'; row 6 old heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' is still on the page). Rows 1, 3, 4, 5, 7, 8 and 9 still match. FAQ hold still in place. Status stays Follow up (yellow), waiting on Randy."
+      "updateText": "Wed 12/9 about 4:40 PM ET (B Dub, WordPress REST content plus a fresh page load in real Chrome): TEM service page 46835 was modified today at 2:27:50 PM ET (site time, same as GMT). All nine #33 rows now match the 10/21 and 11/23 spec. Row 2 heading is now 'What Makes Our Telecom Expense Management Services Different'. The duplicate heading 'How Our Telecom Expense Management Services Improve Visibility and Control' is gone, so it appears once. The row 6 heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' is gone and the one line 'The same MoT® platform also covers SaaS license management and utility expense management...' stays, with both links. Rows 1, 3, 4, 5, 7, 8 and 9 still match. One leftover outside the nine rows: the paragraph 'While other TEM vendors and TEM companies juggle multiple systems...' appears twice in a row under the row 2 heading (the second copy sat under the removed duplicate heading). The image between them has alt text 'What Makes Our TEM Services Different'. Note: the first page load without a cache-busting address still served the old copy from before today's edit. Marked Completed (verified live). The FAQ answer hold for #32 is unchanged."
     },
     {
       "id": "34",
@@ -3170,6 +3206,18 @@
       "nextStep": "Randy: on the TEM Guide first FAQ list, last question, and on https://tellennium.com/telecom-expense-management-faqs/ (live URL https://tellennium.com/telecom-expense-management-tem-faq/), change the link text 'Telecom Expence Management Services' to 'telecom expense management services.' The link stays the same.",
       "updates": [
         {
+          "date": "2026-12-09",
+          "time": "4:40 PM ET",
+          "text": "Wed 12/9 about 4:40 PM ET (B Dub, WordPress REST content plus fresh page loads): NOT fixed. TEM Guide post 27665 still last modified 12/3 4:54:38 PM ET and TEM FAQ post 42791 still last modified 11/24 11:05:51 AM ET. Both still have the link text 'Telecom Expence Management Services' (with the arrow symbol in front) pointing to https://tellennium.com/telecom-expense-management/. The Guide also has a separate correct link 'Telecom expense management services' earlier on the page. Status stays Follow up (yellow), waiting on Randy.",
+          "verified": true
+        },
+        {
+          "date": "2026-12-09",
+          "time": "12:50 PM ET",
+          "text": "Wed 12/9 about 12:50 PM ET (B Dub, real Chrome): the link text 'Telecom Expence Management Services' (links to /telecom-expense-management/) is still on the TEM Guide (post 27665, unchanged since 12/3 4:54:38 PM ET) and on the TEM FAQ (post 42791, unchanged since 11/24 11:05:51 AM ET). Asked wording: 'telecom expense management services'. Status stays Follow up (yellow), waiting on Randy.",
+          "verified": true
+        },
+        {
           "date": "2026-12-04",
           "time": "10:35 AM ET",
           "text": "Fri 12/4 ~10:35 AM ET (B Dub WP REST, UTC converted to ET): TEM Guide post 27665 still last modified 12/3 4:54:38 PM ET, and FAQ post 42791 still last modified 11/24 11:05:51 AM ET, so the leftover typo link text 'Telecom Expence Management Services' is still on both (asked wording is 'telecom expense management services'). Title, meta and H2 still match the 10/21 wording. Status stays Follow up (yellow), waiting on Randy.",
@@ -3279,10 +3327,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-04",
+        "date": "2026-12-09",
         "by": "B Dub"
       },
-      "updateText": "Fri 12/4 ~10:35 AM ET (B Dub WP REST, UTC converted to ET): TEM Guide post 27665 still last modified 12/3 4:54:38 PM ET, and FAQ post 42791 still last modified 11/24 11:05:51 AM ET, so the leftover typo link text 'Telecom Expence Management Services' is still on both (asked wording is 'telecom expense management services'). Title, meta and H2 still match the 10/21 wording. Status stays Follow up (yellow), waiting on Randy.",
+      "updateText": "Wed 12/9 about 4:40 PM ET (B Dub, WordPress REST content plus fresh page loads): NOT fixed. TEM Guide post 27665 still last modified 12/3 4:54:38 PM ET and TEM FAQ post 42791 still last modified 11/24 11:05:51 AM ET. Both still have the link text 'Telecom Expence Management Services' (with the arrow symbol in front) pointing to https://tellennium.com/telecom-expense-management/. The Guide also has a separate correct link 'Telecom expense management services' earlier on the page. Status stays Follow up (yellow), waiting on Randy.",
       "note": "Title, meta, and H2 were verified live 10/21 and stay done. The leftover typo was asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: change the first FAQ-list link text 'Telecom Expence Management - Implementation of Outsourced TEM' to 'telecom expense management services' (link target stays the same) on the TEM Guide and the FAQ page."
     }
   ],
