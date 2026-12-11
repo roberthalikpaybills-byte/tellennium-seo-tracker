@@ -1,5 +1,5 @@
 {
-  "updated": "Fri 12/11 11:55 AM ET",
+  "updated": "Fri 12/11 1:25 PM ET",
   "title": "Tellennium SEO Action Tracker",
   "about": "Single source for the shared SEO tracker. Edit this file, commit, push.",
   "legend": {
@@ -3198,16 +3198,16 @@
       "due": "Oct 16",
       "week": "Wk 14+ (Oct)",
       "sheetStatus": "Not started",
-      "status": "Follow up",
-      "light": "yellow",
+      "status": "Completed",
+      "light": "green",
       "parties": {
         "rob": "done",
-        "randy": "open",
+        "randy": "done",
         "steve": "na",
         "dev": "na"
       },
-      "waitingOn": "Randy",
-      "verified": "Fri 12/11 about 10:28 AM ET (B Dub, WordPress REST via Playwright): NOT fixed yet. The TEM Guide (post 27665, last modified 12/3 4:54:38 PM ET) and the TEM FAQ (post 42791, last modified 11/24 11:05:51 AM ET) each still have 'Expence' once. #36 stays Follow up (yellow), waiting on Randy.",
+      "waitingOn": "Completed (verified live 12/11)",
+      "verified": "Fri 12/11 1:19:44 PM ET: Randy submitted the tracker FormSubmit update for #36: \"Typos Fixed\", done: yes. B Dub verified live Fri 12/11 about 1:22 PM ET (WordPress REST via Playwright, nocache): the TEM Guide (post 27665, last modified 12/11 1:19:02 PM ET) and the TEM FAQ (post 42791, last modified 12/11 1:16:24 PM ET) each have 0 occurrences of 'Expence'. The last FAQ answer link on both pages now reads 'Telecom Expense Management Services' (same link, https://tellennium.com/telecom-expense-management/). Site-wide WP REST search for 'Expence' returned 0 posts and 0 pages. #36 is Completed (green).",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
@@ -3215,8 +3215,14 @@
         "sent": "/sent/2026-10-21-randy/",
         "sentLabel": "Sent to Randy 10/21"
       },
-      "nextStep": "Randy: on the TEM Guide first FAQ list, last question, and on https://tellennium.com/telecom-expense-management-faqs/ (live URL https://tellennium.com/telecom-expense-management-tem-faq/), change the link text 'Telecom Expence Management Services' to 'telecom expense management services.' The link stays the same.",
+      "nextStep": "Completed: the Expence typo is fixed on the TEM Guide and the TEM FAQ, verified live 12/11. Nothing left.",
       "updates": [
+        {
+          "date": "2026-12-11",
+          "time": "1:22 PM ET",
+          "text": "Fri 12/11 1:19:44 PM ET: Randy submitted the tracker FormSubmit update for #36: \"Typos Fixed\", done: yes. B Dub verified live Fri 12/11 about 1:22 PM ET (WordPress REST via Playwright, nocache): the TEM Guide (post 27665, last modified 12/11 1:19:02 PM ET) and the TEM FAQ (post 42791, last modified 12/11 1:16:24 PM ET) each have 0 occurrences of 'Expence'. The last FAQ answer link on both pages now reads 'Telecom Expense Management Services' (same link, https://tellennium.com/telecom-expense-management/). Site-wide WP REST search for 'Expence' returned 0 posts and 0 pages. #36 is Completed (green).",
+          "verified": true
+        },
         {
           "date": "2026-12-11",
           "time": "~10:28 AM ET",
@@ -3358,14 +3364,14 @@
       ],
       "lastUpdate": {
         "date": "2026-12-11",
-        "by": "B Dub live check"
+        "by": "B Dub"
       },
-      "updateText": "Fri 12/11 about 10:28 AM ET (B Dub, WordPress REST via Playwright): NOT fixed yet. The TEM Guide (post 27665, last modified 12/3 4:54:38 PM ET) and the TEM FAQ (post 42791, last modified 11/24 11:05:51 AM ET) each still have 'Expence' once. #36 stays Follow up (yellow), waiting on Randy.",
+      "updateText": "Fri 12/11 1:19:44 PM ET: Randy submitted the tracker FormSubmit update for #36: \"Typos Fixed\", done: yes. B Dub verified live Fri 12/11 about 1:22 PM ET (WordPress REST via Playwright, nocache): the TEM Guide (post 27665, last modified 12/11 1:19:02 PM ET) and the TEM FAQ (post 42791, last modified 12/11 1:16:24 PM ET) each have 0 occurrences of 'Expence'. The last FAQ answer link on both pages now reads 'Telecom Expense Management Services' (same link, https://tellennium.com/telecom-expense-management/). Site-wide WP REST search for 'Expence' returned 0 posts and 0 pages. #36 is Completed (green).",
       "note": "Title, meta, and H2 were verified live 10/21 and stay done. The leftover typo was asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: change the first FAQ-list link text 'Telecom Expence Management - Implementation of Outsourced TEM' to 'telecom expense management services' (link target stays the same) on the TEM Guide and the FAQ page."
     }
   ],
-  "lastUpdated": "Thu 12/10 about 2:20 PM ET",
-  "updateNote": "Fri 12/11 about 10:30 AM ET: live recheck of #36 (WordPress REST). 'Expence' is still on the TEM Guide and the TEM FAQ, so #36 stays yellow. No SEO tracker light changed. Previous: Thu 12/10 about 2:20 PM ET: Randy update logged (his email Thu 12/10 1:35 PM ET, 'Re: Back in Hubspot'). Randy says he finished #33 (already Completed and verified live 12/9) and is working on #36. Live check: 'Expence' is still on the TEM Guide and the TEM FAQ, so #36 stays yellow. No SEO tracker light changed.",
+  "lastUpdated": "Fri 12/11 about 1:25 PM ET",
+  "updateNote": "Fri 12/11 about 1:25 PM ET: Randy's #36 FormSubmit (1:19:44 PM ET, 'Typos Fixed') verified live, so #36 is Completed and green. Previous: Fri 12/11 about 10:30 AM ET: live recheck of #36 (WordPress REST). 'Expence' is still on the TEM Guide and the TEM FAQ, so #36 stays yellow. No SEO tracker light changed. Previous: Thu 12/10 about 2:20 PM ET: Randy update logged (his email Thu 12/10 1:35 PM ET, 'Re: Back in Hubspot'). Randy says he finished #33 (already Completed and verified live 12/9) and is working on #36. Live check: 'Expence'",
   "seoPipeline": {
     "title": "SEO Pipeline",
     "subtitle": "Top three focus for full green close this week.",
@@ -3452,6 +3458,11 @@
   },
   "banner": "Updates log backfilled for all 36 items, Oct 13, 2026",
   "systemUpdates": [
+    {
+      "date": "2026-12-11",
+      "time": "1:25 PM ET",
+      "text": "Fri 12/11 1:25 PM ET: Randy's FormSubmit update for #36 (1:19:44 PM ET, \"Typos Fixed\", done: yes) verified live. 'Expence' is gone from the TEM Guide and the TEM FAQ and from the whole site search. #36 moved from yellow to green (Completed). Tracker now 17 green, 1 light green, 15 yellow, 3 gray, 0 red."
+    },
     {
       "date": "2026-12-02",
       "time": "2:56 PM ET",
@@ -3732,12 +3743,6 @@
       "who": "Randy",
       "text": "Mon 11/30 ~6:20 PM ET (B Dub WP REST + live page): TEM service page (page 46835, modified 11/24 9:14 AM ET) still only partly matches the nine Current/New copy edits asked in Rob's 11/23 3:09:18 PM ET SEO Items Sync email. Rows 1, 3, 4, 5, and 8 are done. Remaining gaps: row 2 heading, row 6 old heading still present, row 7 heading not renamed and leftover list/closing paragraph still present, row 9 image alt unchanged. FAQ hold is still in place.",
       "next": "Waiting on Randy for the remaining #33 copy edits. Verify those rows live once done. FAQ wording waits for #32."
-    },
-    {
-      "ref": "#36",
-      "who": "Randy",
-      "text": "Mon 11/30 ~6:20 PM ET (B Dub live page): leftover typo asked in Rob's 11/23 3:09:18 PM ET SEO Items Sync email is still not fully fixed. TEM Guide first FAQ (post 27665) and the FAQ page (post 42791, /telecom-expense-management-tem-faq/; /telecom-expense-management-faqs/ redirects there) both use 'Telecom Expence Management Services'. Asked wording is 'telecom expense management services.' Title, meta, and H2 remain verified live 10/21.",
-      "next": "Waiting on Randy to change the typo link text on both pages. Verify the exact wording live once done."
     },
     {
       "ref": "Homepage title",
