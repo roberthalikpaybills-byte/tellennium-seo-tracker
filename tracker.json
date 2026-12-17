@@ -1,5 +1,5 @@
 {
-  "updated": "Thu 12/17 3:52 PM ET",
+  "updated": "Thu 12/17 3:56 PM ET",
   "title": "Tellennium SEO Action Tracker",
   "about": "Single source for the shared SEO tracker. Edit this file, commit, push.",
   "legend": {
@@ -1808,23 +1808,29 @@
       "due": "Sep 18",
       "week": "Wk 12 (Sep 15-19)",
       "sheetStatus": "In progress",
-      "status": "Rob/B Dub review for final complete",
-      "light": "vgreen",
+      "status": "Completed",
+      "light": "green",
       "parties": {
         "rob": "done",
         "randy": "done",
         "steve": "na",
-        "dev": "waiting"
+        "dev": "done"
       },
-      "waitingOn": "Rob",
-      "verified": "Wed 12/9 about 12:50 PM ET (B Dub, real Chrome): calculator page 14968 loads and its three inputs accept values (test: monthly spend, invoices per month, mobile devices). Clicking Next moves to the results step, which asks for first name, last name and work email before showing the estimate. Not submitted, so the final result was not seen. Light green: Rob/B Dub review for final complete.",
+      "waitingOn": "",
+      "verified": "2026-12-17: Rob approved #18 Completed 3:55 PM ET (calculator live, linked from the ID26 TEM cost article and TEM service page; B Dub check 12/9). Optional throwaway-email test on Rob's spot-check list.",
       "sheetDiff": "Sheet says In progress; Rob's part is done, waiting on Randy.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1790797144264&OR=EXCEL%2DWEB%2EBODY%2ENT&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": "https://seo-item-18.vercel.app/"
       },
-      "nextStep": "Rob: run one estimate with a throwaway email to see the result. Then mark #18 Completed.",
+      "nextStep": "Done. Optional Rob spot-check: run one quick estimate with a throwaway email when convenient.",
       "updates": [
+        {
+          "date": "2026-12-17",
+          "time": "3:55 PM ET",
+          "text": "Thu 12/17 3:55 PM ET: Rob approved marking #18 Completed. The calculator is live at https://tellennium.com/estimate-your-companys-cost-savings/ and the ID26 TEM cost article and TEM service page link to it. Marked Completed (green). An optional throwaway-email test of the final results screen is noted on Rob's spot-check list.",
+          "verified": true
+        },
         {
           "date": "2026-12-09",
           "time": "12:50 PM ET",
@@ -1887,10 +1893,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-09",
-        "by": "B Dub"
+        "date": "2026-12-17",
+        "by": "Rob / B Dub"
       },
-      "updateText": "Wed 12/9 about 12:50 PM ET (B Dub, real Chrome on https://tellennium.com/estimate-your-companys-cost-savings/): the calculator accepts the three inputs and Next advances to a contact step (first name, last name, work email) that gates the results. Not submitted, so no lead was created and the result screen was not seen. Status moved from Waiting (yellow) to Rob/B Dub review for final complete (light green). Rob runs one estimate with a throwaway email; then it can be Completed. The ID26 cost article and the TEM service page already link to the calculator.",
+      "updateText": "Thu 12/17 3:55 PM ET: Rob approved marking #18 Completed. The calculator is live at https://tellennium.com/estimate-your-companys-cost-savings/ and the ID26 TEM cost article and TEM service page link to it. Marked Completed (green). An optional throwaway-email test of the final results screen is noted on Rob's spot-check list.",
       "sent": "/sent/2026-12-01-randy/"
     },
     {
@@ -2534,23 +2540,29 @@
       "due": "Oct 9",
       "week": "Wk 14+ (Oct)",
       "sheetStatus": "Not started",
-      "status": "Rob/B Dub review for final complete",
-      "light": "vgreen",
+      "status": "Completed",
+      "light": "green",
       "parties": {
-        "rob": "open",
+        "rob": "done",
         "randy": "done",
         "steve": "na",
         "dev": "na"
       },
-      "waitingOn": "Rob (decide whether Randy's disavow closes #28 or it stays ongoing)",
-      "verified": "",
+      "waitingOn": "",
+      "verified": "2026-12-17: Rob approved #28 Completed 3:55 PM ET, based on Randy's disavow work reported 12/11 (filed about 12/10) and Randy's 12/17 form confirmation. Optional Search Console spot-check on Rob's spot-check list.",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Rob: confirm with Randy that the disavow is filed in Search Console, then mark #28 Completed or keep it Ongoing as a periodic review.",
+      "nextStep": "Done for 2026. Optional Rob spot-check in Search Console when convenient; future sweeps roll to periodic 2027 maintenance.",
       "updates": [
+        {
+          "date": "2026-12-17",
+          "time": "3:55 PM ET",
+          "text": "Thu 12/17 3:55 PM ET: Rob approved marking #28 Completed, based on Randy's SEMrush disavow work (Fri 12/11 meeting: about 100 junk backlinks reviewed by hand, disavow filed about Thu 12/10) and Randy's 12/17 confirmation (\"Disavowed\", done: yes). Marked Completed (green) for 2026. An optional Search Console spot-check is noted on Rob's spot-check list; future disavow sweeps roll to periodic 2027 maintenance.",
+          "verified": true
+        },
         {
           "date": "2026-12-17",
           "time": "3:41 PM ET",
@@ -2596,9 +2608,9 @@
       ],
       "lastUpdate": {
         "date": "2026-12-17",
-        "by": "Randy (tracker form)"
+        "by": "Rob / B Dub"
       },
-      "updateText": "Thu 12/17 3:41:14 PM ET: Randy submitted the tracker form update for #28: \"Disavowed\", done: yes (FormSubmit email to B Dub, cc Rob, 3:42:30 PM ET). Randy reported it done. The submission gives no domain count or file details, and a disavow in Google Search Console cannot be checked from outside. Status moved from Ongoing (yellow) to Rob/B Dub review for final complete (light green). Not marked Completed: Rob decides whether this closes #28 or whether #28 stays ongoing as a periodic disavow review."
+      "updateText": "Thu 12/17 3:55 PM ET: Rob approved marking #28 Completed, based on Randy's SEMrush disavow work (Fri 12/11 meeting: about 100 junk backlinks reviewed by hand, disavow filed about Thu 12/10) and Randy's 12/17 confirmation (\"Disavowed\", done: yes). Marked Completed (green) for 2026. An optional Search Console spot-check is noted on Rob's spot-check list; future disavow sweeps roll to periodic 2027 maintenance."
     },
     {
       "id": "29",
@@ -3389,8 +3401,8 @@
       "note": "Title, meta, and H2 were verified live 10/21 and stay done. The leftover typo was asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: change the first FAQ-list link text 'Telecom Expence Management - Implementation of Outsourced TEM' to 'telecom expense management services' (link target stays the same) on the TEM Guide and the FAQ page."
     }
   ],
-  "lastUpdated": "Thu 12/17 3:52 PM ET",
-  "updateNote": "12/17 3:52 PM ET: Rob confirmed Randy is working on #32 (moved from Waiting to In progress, not completed yet). #6, #12 and #13 were already Completed (12/3). #28 is light green awaiting Rob review.",
+  "lastUpdated": "Thu 12/17 3:56 PM ET",
+  "updateNote": "12/17 3:56 PM ET: Rob approved marking #18 (ROI Calculator) and #28 (Disavow review) Completed; both are now green. Optional spot-checks for Rob are listed in the end-of-calendar notes. Earlier today: #32 moved to In progress (Randy working on it); #6, #12 and #13 were already Completed (12/3).",
   "seoPipeline": {
     "title": "SEO Pipeline",
     "subtitle": "Top three focus for full green close this week.",
@@ -3477,6 +3489,11 @@
   },
   "banner": "Updates log backfilled for all 36 items, Oct 13, 2026",
   "systemUpdates": [
+    {
+      "date": "2026-12-17",
+      "time": "3:56 PM ET",
+      "text": "Thu 12/17 3:56 PM ET: Rob approved marking #18 (ROI Calculator) and #28 (Disavow review) Completed. Both moved from Rob/B Dub review for final complete (light green) to Completed (green). Optional spot-checks for Rob are noted in the end-of-calendar notes. Tracker now 19 green, 0 light green, 14 yellow, 3 gray, 0 red."
+    },
     {
       "date": "2026-12-17",
       "time": "3:45 PM ET",
