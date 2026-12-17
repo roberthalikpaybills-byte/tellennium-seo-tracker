@@ -1,5 +1,5 @@
 {
-  "updated": "Thu 12/17 3:45 PM ET",
+  "updated": "Thu 12/17 3:52 PM ET",
   "title": "Tellennium SEO Action Tracker",
   "about": "Single source for the shared SEO tracker. Edit this file, commit, push.",
   "legend": {
@@ -2842,7 +2842,7 @@
       "due": "Oct 16",
       "week": "Wk 14+ (Oct)",
       "sheetStatus": "Not started",
-      "status": "Waiting",
+      "status": "In progress",
       "light": "yellow",
       "parties": {
         "rob": "open",
@@ -2850,7 +2850,7 @@
         "steve": "done",
         "dev": "na"
       },
-      "waitingOn": "Rob (send the #32 spec after #16), then Randy",
+      "waitingOn": "Randy (working on it)",
       "verified": "Mon 11/23 ~12:45 PM ET (B Dub WP REST): TEM service page (46835, modified 11/13 3:21 PM ET) yoast_head_json schema still outputs @type TechArticle, not WebPage + Service. Still waiting on Steve then Dev.",
       "sheetDiff": "",
       "links": {
@@ -2859,6 +2859,12 @@
       },
       "nextStep": "Rob: send Randy the #32 TEM service page schema spec after #16. Steve can supply schema info if Randy needs it.",
       "updates": [
+        {
+          "date": "2026-12-17",
+          "time": "3:50 PM ET",
+          "by": "Rob (via B Dub)",
+          "text": "Rob confirmed Randy is actively working on #32 (not completed yet). Moved from Waiting to In progress."
+        },
         {
           "date": "2026-12-02",
           "time": "2:56 PM ET",
@@ -2891,10 +2897,11 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-02",
-        "by": "Steve"
+        "date": "2026-12-17",
+        "by": "Rob (via B Dub)"
       },
-      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Randy builds the TEM service page schema, and he can supply schema info if Randy needs it. He noted the #32 Word document already appears to have the information. Owner is now Randy. Next step: Rob sends Randy the #32 spec after #16. Do not mark Completed."
+      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Randy builds the TEM service page schema, and he can supply schema info if Randy needs it. He noted the #32 Word document already appears to have the information. Owner is now Randy. Next step: Rob sends Randy the #32 spec after #16. Do not mark Completed.",
+      "next": "Randy: finish switching the TEM service page schema from TechArticle to WebPage + Service and merging the duplicate FAQPage blocks, then Rob/B Dub verify live."
     },
     {
       "id": "33",
@@ -3382,8 +3389,8 @@
       "note": "Title, meta, and H2 were verified live 10/21 and stay done. The leftover typo was asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: change the first FAQ-list link text 'Telecom Expence Management - Implementation of Outsourced TEM' to 'telecom expense management services' (link target stays the same) on the TEM Guide and the FAQ page."
     }
   ],
-  "lastUpdated": "Thu 12/17 about 3:45 PM ET",
-  "updateNote": "Thu 12/17 about 3:45 PM ET: logged Randy's #28 tracker form update (3:41:14 PM ET, \"Disavowed\", done: yes) and the missed Fri 12/11 meeting note that Randy filed a disavow about 12/10. #28 moved from Ongoing (yellow) to Rob/B Dub review for final complete (light green); Rob decides whether it closes. No Randy update on #32 found in the B Dub inbox or workspace files. Tracker now 17 green, 2 light green, 14 yellow, 3 gray, 0 red. Previous: Fri 12/11 about 1:25 PM ET: Randy's #36 FormSubmit (1:19:44 PM ET, 'Typos Fixed') verified live, so #36 is Completed and green. Previous: Fri 12/11 about 10:30 AM ET: live recheck of #36 (WordPress REST). 'Expence' is still on the TEM Guide and the TEM FAQ, so #36 stays yellow. No SEO tracker light changed. Previous: Thu 12/10 about 2:20 PM ET: Randy update logged (his email Thu 12/10 1:35 PM ET, 'Re: Back in Hubspot'). Randy says he finished #33 (already Completed and verified live 12/9) and is working on #36. Live check: 'Expence'",
+  "lastUpdated": "Thu 12/17 3:52 PM ET",
+  "updateNote": "12/17 3:52 PM ET: Rob confirmed Randy is working on #32 (moved from Waiting to In progress, not completed yet). #6, #12 and #13 were already Completed (12/3). #28 is light green awaiting Rob review.",
   "seoPipeline": {
     "title": "SEO Pipeline",
     "subtitle": "Top three focus for full green close this week.",
