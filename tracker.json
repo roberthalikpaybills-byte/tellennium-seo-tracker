@@ -2873,6 +2873,13 @@
       "updates": [
         {
           "date": "2026-12-22",
+          "time": "4:24 PM ET",
+          "by": "Randy (via tracker form)",
+          "text": "Randy resubmitted #32 done (\"schena work\", 4:24:33 PM ET) right after the 4:21 PM ET submission under Steve's name. Already verified live and marked Completed (green).",
+          "verified": true
+        },
+        {
+          "date": "2026-12-22",
           "time": "4:21 PM ET",
           "by": "Steve (via tracker form) / B Dub",
           "text": "Steve submitted #32 done (\"Schema work\", 4:21 PM ET). Live WP REST check confirmed page 46835 modified 12/22 4:20:43 PM ET: Yoast schema switched from TechArticle to WebPage and page content has 1 FAQPage block. Marked Completed (green); optional Rich Results Test spot-check added to end-of-calendar notes.",
@@ -2917,7 +2924,7 @@
       ],
       "lastUpdate": {
         "date": "2026-12-22",
-        "by": "Steve (via tracker form) / B Dub"
+        "by": "Randy (via tracker form) / B Dub"
       },
       "updateText": "Tue 12/22 4:21 PM ET: Steve submitted #32 via tracker form (\"Schema work\", done: yes). Live WP REST check ~4:25 PM ET confirmed page 46835 updated at 4:20:43 PM ET: Yoast schema switched from TechArticle to WebPage, and page content has a single FAQPage block. Marked Completed (green) per Rob's 12/17 rule; optional Rich Results Test spot-check added to end-of-calendar notes.",
       "next": "Done. Optional Rich Results Test spot-check when convenient."
