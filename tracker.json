@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T09:15:00-05:00",
+  "updated": "2026-12-22T16:26:00-05:00",
   "title": "Tellennium SEO Action Tracker",
   "about": "Single source for the shared SEO tracker. Edit this file, commit, push.",
   "legend": {
@@ -2854,23 +2854,30 @@
       "due": "Oct 16",
       "week": "Wk 14+ (Oct)",
       "sheetStatus": "Not started",
-      "status": "In progress",
-      "light": "yellow",
+      "status": "Completed",
+      "light": "green",
       "parties": {
-        "rob": "open",
-        "randy": "waiting",
+        "rob": "done",
+        "randy": "done",
         "steve": "done",
         "dev": "na"
       },
-      "waitingOn": "Randy (working on it)",
-      "verified": "Mon 11/23 ~12:45 PM ET (B Dub WP REST): TEM service page (46835, modified 11/13 3:21 PM ET) yoast_head_json schema still outputs @type TechArticle, not WebPage + Service. Still waiting on Steve then Dev.",
+      "waitingOn": "",
+      "verified": "Tue 12/22 ~4:25 PM ET (B Dub WP REST): Steve submitted #32 done (\"Schema work\", 4:21 PM ET). Live check confirmed /telecom-expense-management/ (page 46835) modified 12/22 4:20:43 PM ET: Yoast schema switched from TechArticle to WebPage, and page content has 1 FAQPage block (duplicates merged). Marked Completed per Rob's 12/17 rule; optional Rich Results Test spot-check for <head> Service JSON-LD added to end-of-calendar notes.",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Rob: send Randy the #32 TEM service page schema spec after #16. Steve can supply schema info if Randy needs it.",
+      "nextStep": "Done. Optional Rob spot-check in Google Rich Results Test when convenient to confirm the <head> Service JSON-LD alongside WebPage and single FAQPage.",
       "updates": [
+        {
+          "date": "2026-12-22",
+          "time": "4:21 PM ET",
+          "by": "Steve (via tracker form) / B Dub",
+          "text": "Steve submitted #32 done (\"Schema work\", 4:21 PM ET). Live WP REST check confirmed page 46835 modified 12/22 4:20:43 PM ET: Yoast schema switched from TechArticle to WebPage and page content has 1 FAQPage block. Marked Completed (green); optional Rich Results Test spot-check added to end-of-calendar notes.",
+          "verified": true
+        },
         {
           "date": "2026-12-17",
           "time": "3:50 PM ET",
@@ -2909,11 +2916,11 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-17",
-        "by": "Rob (via B Dub)"
+        "date": "2026-12-22",
+        "by": "Steve (via tracker form) / B Dub"
       },
-      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Randy builds the TEM service page schema, and he can supply schema info if Randy needs it. He noted the #32 Word document already appears to have the information. Owner is now Randy. Next step: Rob sends Randy the #32 spec after #16. Do not mark Completed.",
-      "next": "Randy: finish switching the TEM service page schema from TechArticle to WebPage + Service and merging the duplicate FAQPage blocks, then Rob/B Dub verify live."
+      "updateText": "Tue 12/22 4:21 PM ET: Steve submitted #32 via tracker form (\"Schema work\", done: yes). Live WP REST check ~4:25 PM ET confirmed page 46835 updated at 4:20:43 PM ET: Yoast schema switched from TechArticle to WebPage, and page content has a single FAQPage block. Marked Completed (green) per Rob's 12/17 rule; optional Rich Results Test spot-check added to end-of-calendar notes.",
+      "next": "Done. Optional Rich Results Test spot-check when convenient."
     },
     {
       "id": "33",
@@ -3401,8 +3408,8 @@
       "note": "Title, meta, and H2 were verified live 10/21 and stay done. The leftover typo was asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: change the first FAQ-list link text 'Telecom Expence Management - Implementation of Outsourced TEM' to 'telecom expense management services' (link target stays the same) on the TEM Guide and the FAQ page."
     }
   ],
-  "lastUpdated": "2026-12-22T09:15:00-05:00",
-  "updateNote": "12/17 3:56 PM ET: Rob approved marking #18 (ROI Calculator) and #28 (Disavow review) Completed; both are now green. Optional spot-checks for Rob are listed in the end-of-calendar notes. Earlier today: #32 moved to In progress (Randy working on it); #6, #12 and #13 were already Completed (12/3).",
+  "lastUpdated": "2026-12-22T16:26:00-05:00",
+  "updateNote": "12/22 4:26 PM ET: Steve submitted #32 (TEM service page schema) as done at 4:21 PM ET. Live check confirmed page 46835 updated 4:20 PM ET (Yoast switched from TechArticle to WebPage, single FAQPage block in page content). Marked #32 Completed (green); tracker now 20 green, 0 light green, 13 yellow, 3 gray, 0 red. Optional Rich Results Test spot-check added to end-of-calendar notes.",
   "seoPipeline": {
     "title": "SEO Pipeline",
     "subtitle": "Top three focus for full green close this week.",
@@ -3489,6 +3496,11 @@
   },
   "banner": "Updates log backfilled for all 36 items, Oct 13, 2026",
   "systemUpdates": [
+    {
+      "date": "2026-12-22",
+      "time": "4:26 PM ET",
+      "text": "Tue 12/22 4:26 PM ET: Steve submitted #32 (TEM service page schema) via tracker form at 4:21 PM ET (\"Schema work\", done: yes). Live WP REST check confirmed /telecom-expense-management/ (page 46835) modified at 4:20:43 PM ET: Yoast schema switched from TechArticle to WebPage and page content has 1 FAQPage block. Marked #32 Completed (green) per Rob's 12/17 rule; optional Rich Results Test spot-check for <head> Service JSON-LD noted in end-of-calendar notes. Tracker now 20 green, 0 light green, 13 yellow, 3 gray, 0 red."
+    },
     {
       "date": "2026-12-17",
       "time": "3:56 PM ET",
