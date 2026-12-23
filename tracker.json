@@ -1472,12 +1472,12 @@
       "status": "Waiting",
       "light": "yellow",
       "parties": {
-        "rob": "open",
-        "randy": "waiting",
-        "steve": "done",
+        "rob": "done",
+        "randy": "partial",
+        "steve": "na",
         "dev": "na"
       },
-      "waitingOn": "Rob (send the redirect worksheet when ready, one item at a time), then Randy",
+      "waitingOn": "Randy",
       "verified": "",
       "sheetDiff": "",
       "links": {
@@ -1485,8 +1485,15 @@
         "legacyVercelRevisions": "",
         "redirectWorksheet": "https://tellenniumhuboversightvercel.vercel.app/seo/support/SEO15_redirect_worksheet.csv"
       },
-      "nextStep": "Rob: send Randy the redirect worksheet when ready, one item at a time. Then Randy looks at the redirects.",
+      "nextStep": "Randy: change the 'Contact Us to Find Out More' button in Elementor blog template 5357 from ?page_id=3388 to https://tellennium.com/contact/ (Rob sent note 12/23 1:46 PM ET; clears 152 of 169 redirect URLs).",
       "updates": [
+        {
+          "date": "2026-12-23",
+          "time": "1:46 PM ET",
+          "by": "Rob (bcc email 31478321)",
+          "text": "Rob emailed Randy the plain Elementor template 5357 button fix (?page_id=3388 -> https://tellennium.com/contact/), clearing 152 of 169 Page with redirect URLs. Waiting on Randy; verify live before marking Completed.",
+          "verified": true
+        },
         {
           "date": "2026-12-23",
           "time": "1:36 PM ET",
@@ -1514,10 +1521,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-02",
-        "by": "Steve"
+        "date": "2026-12-23",
+        "by": "Rob + B Dub"
       },
-      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve said Randy will look at the redirects. Owner is now Randy. It is no longer waiting on Steve to name a developer. Next step: Rob sends Randy the redirect worksheet when ready (one item at a time). Worksheet: https://tellenniumhuboversightvercel.vercel.app/seo/support/SEO15_redirect_worksheet.csv. Do not mark Completed."
+      "updateText": "Wed 12/23 1:46 PM ET: Rob emailed Randy the Elementor template 5357 Contact button fix (?page_id=3388 -> /contact/). Waiting on Randy."
     },
     {
       "id": "16",
@@ -1917,23 +1924,30 @@
       "due": "Sep 25",
       "week": "Wk 13 (Sep 22-26)",
       "sheetStatus": "In progress",
-      "status": "In progress",
+      "status": "Waiting",
       "light": "yellow",
       "parties": {
-        "rob": "open",
-        "randy": "waiting",
-        "steve": "done",
+        "rob": "done",
+        "randy": "partial",
+        "steve": "na",
         "dev": "na"
       },
-      "waitingOn": "Rob (confirm the Contact button in a browser), then Randy or the developer to change the button link",
+      "waitingOn": "Randy",
       "verified": "",
       "sheetDiff": "Sheet says In progress. Steve sent both exports 12/4; triage done 12/23.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Rob: open any blog post in a browser, view source, and search for page_id=3388 to confirm the 'Contact Us to Find Out More' button still uses it. Then Randy changes that button link in the blog post template to https://tellennium.com/contact/. Also request indexing in Search Console for /building-the-business-case-for-technology-expense-management/. Recheck the report after Google revalidates.",
+      "nextStep": "Randy: fix the ?page_id=3388 Contact button in Elementor template 5357 (Rob sent note 12/23 1:46 PM ET). Plus one Request Indexing click in Search Console on /building-the-business-case-for-technology-expense-management/.",
       "updates": [
+        {
+          "date": "2026-12-23",
+          "time": "1:46 PM ET",
+          "by": "Rob (bcc email 31478321)",
+          "text": "Rob emailed Randy the Elementor template 5357 Contact button fix (?page_id=3388 -> https://tellennium.com/contact/), clearing 36 junk URLs. Waiting on Randy, plus one Request Indexing click for the Business Case post.",
+          "verified": true
+        },
         {
           "date": "2026-12-23",
           "time": "1:36 PM ET",
@@ -1980,9 +1994,9 @@
       ],
       "lastUpdate": {
         "date": "2026-12-23",
-        "by": "B Dub"
+        "by": "Rob + B Dub"
       },
-      "updateText": "Wed 12/23 1:36 PM ET: Steve already sent both Search Console exports on Fri 12/4 9:50 AM ET (Re: Search Console exports for #19) and said he clicked Validate Fix. Crawled - currently not indexed is now 100 URLs, down from 399: 36 are ?page_id=3388 junk, 35 are RSS /feed/ URLs, 8 are WordPress JS files or an old PDF, 2 are tag pages, and 19 are real blog posts. Of the 19 posts, 18 show up in web search now and 1 does not: /building-the-business-case-for-technology-expense-management/. WordPress ID 3388 is the Contact Us page. Saved blog post pages from Dec 9 to 17 show a 'Contact Us to Find Out More' button in the blog post template linking to the relative address ?page_id=3388, which creates a junk Contact-page copy on each post (188 URLs across both reports). No longer waiting on Steve. Next: confirm the button in a browser, change its link to https://tellennium.com/contact/, and request indexing for the one missing post."
+      "updateText": "Wed 12/23 1:46 PM ET: Rob emailed Randy the Elementor template 5357 Contact button fix. Moved to Waiting on Randy; one post still needs Request Indexing."
     },
     {
       "id": "20",
