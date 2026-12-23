@@ -83,7 +83,7 @@
       "phase": "July",
       "priority": "HIGH",
       "action": "Fix MMS cannibalization. Assign each competing page a unique target keyword; all link to the service-page hub.",
-      "howTo": "Assign one unique primary keyword to each of the 5 competing MMS pages and link each up to /managed-mobility-services/ (hub):\n• /managed-mobility-services/ = 'managed mobility services' (hub)\n• /6-areas-of-managed-mobility-services.../ = 'areas of managed mobility services'\n• /your-guide-to-managed-mobility-services/ = 'managed mobility services guide'\n• /managed-mobility-services-faq/ = 'managed mobility services FAQ'\n• /managed-mobility-services-mms-vs-mdm.../ = 'MMS vs MDM'\nUpdate each page's title/H1/meta to its assigned term.\nDone when: no two MMS pages share a primary keyword and all link to the hub.",
+      "howTo": "Assign one unique primary keyword to each of the 5 competing MMS pages and link each up to /managed-mobility-services/ (hub):\n\u2022 /managed-mobility-services/ = 'managed mobility services' (hub)\n\u2022 /6-areas-of-managed-mobility-services.../ = 'areas of managed mobility services'\n\u2022 /your-guide-to-managed-mobility-services/ = 'managed mobility services guide'\n\u2022 /managed-mobility-services-faq/ = 'managed mobility services FAQ'\n\u2022 /managed-mobility-services-mms-vs-mdm.../ = 'MMS vs MDM'\nUpdate each page's title/H1/meta to its assigned term.\nDone when: no two MMS pages share a primary keyword and all link to the hub.",
       "page": "Keyword: managed mobility services (590 vol)\n5 competing URLs",
       "owner": "Rob",
       "due": "Jul 11",
@@ -161,7 +161,7 @@
       "phase": "July",
       "priority": "HIGH",
       "action": "Lock the TEM cluster architecture: one owner page per head term so Google/AI read the clusters clearly; reassign competing URLs.",
-      "howTo": "Apply the master-map owner assignments:\n• 'telecom expense management' (8,100) = owner /your-guide-to-telecom-expense-management/\n• 'telecom expense management services' (2,400) = owner /telecom-expense-management/ (remove the term from the Guide and homepage)\n• 'technology expense management' (1,900) = owner /what-is-the-difference-between-telecom-expense-management-and-technology-expense-management/\nFor each: point competing pages' internal links to the owner and remove the term from competitors' title/H1/meta.\nDone when: each head term has a single owner and competitors link to it.",
+      "howTo": "Apply the master-map owner assignments:\n\u2022 'telecom expense management' (8,100) = owner /your-guide-to-telecom-expense-management/\n\u2022 'telecom expense management services' (2,400) = owner /telecom-expense-management/ (remove the term from the Guide and homepage)\n\u2022 'technology expense management' (1,900) = owner /what-is-the-difference-between-telecom-expense-management-and-technology-expense-management/\nFor each: point competing pages' internal links to the owner and remove the term from competitors' title/H1/meta.\nDone when: each head term has a single owner and competitors link to it.",
       "page": "TEM cluster (64 pages / ~220 traffic)\nHub: /your-guide-to-telecom-expense-management/",
       "owner": "Rob",
       "due": "Jul 18",
@@ -294,7 +294,7 @@
         {
           "date": "2026-11-06",
           "time": "8:00 AM",
-          "text": "11/6 about 8:00 AM ET: B Dub browser reconfirm on the public homepage. Title-case \"Telecom Expense Management Services\" still links to /telecom-expense-management/. Item stays Follow up for Rob’s review before Completed.",
+          "text": "11/6 about 8:00 AM ET: B Dub browser reconfirm on the public homepage. Title-case \"Telecom Expense Management Services\" still links to /telecom-expense-management/. Item stays Follow up for Rob\u2019s review before Completed.",
           "verified": true
         },
         {
@@ -635,13 +635,13 @@
         {
           "date": "2026-10-23",
           "time": "10:05 AM",
-          "text": "Live check 10/23 ~10:05 AM (box browser): public Crunchbase profile still has no 'TIMS' and no 'procurement consulting'. Short description: 'Tellennium manages enterprise telecom, mobility, utility, cloud, and SaaS expenses on its Management of Things® (MoT®) platform.' About says 'Tellennium, an Optric company...'. Logo shows Tellennium with 'An Optric Company'. Products: MoT platform and TEM. Screenshot: /evidence/crunchbase_2026-10-23.png. Verified.",
+          "text": "Live check 10/23 ~10:05 AM (box browser): public Crunchbase profile still has no 'TIMS' and no 'procurement consulting'. Short description: 'Tellennium manages enterprise telecom, mobility, utility, cloud, and SaaS expenses on its Management of Things\u00ae (MoT\u00ae) platform.' About says 'Tellennium, an Optric company...'. Logo shows Tellennium with 'An Optric Company'. Products: MoT platform and TEM. Screenshot: /evidence/crunchbase_2026-10-23.png. Verified.",
           "verified": true
         },
         {
           "date": "2026-10-22",
           "time": "1:28 PM",
-          "text": "Live check 10/22 (box browser): public Crunchbase profile has no 'TIMS'. Short and long descriptions use Management of Things® (MoT®) and list current services (telecom, mobility, utility, cloud, SaaS). Optric logo shows, HQ Louisville, KY, website www.tellennium.com, 'Founded in 1999' in the description. Screenshot: /evidence/crunchbase_2026-10-22.png. Verified.",
+          "text": "Live check 10/22 (box browser): public Crunchbase profile has no 'TIMS'. Short and long descriptions use Management of Things\u00ae (MoT\u00ae) and list current services (telecom, mobility, utility, cloud, SaaS). Optric logo shows, HQ Louisville, KY, website www.tellennium.com, 'Founded in 1999' in the description. Screenshot: /evidence/crunchbase_2026-10-22.png. Verified.",
           "verified": true
         },
         {
@@ -1660,7 +1660,7 @@
         {
           "date": "2026-11-06",
           "time": "8:00 AM",
-          "text": "11/6 about 8:00 AM ET: B Dub browser reconfirm - \"Strong SaaS management\" still a real link to https://tellennium.com/saas-license-management/ on the public overspending article. Sophie’s 11/6 morning sync still listed #17 as plain text on the public page; hub keeps verified-live (this recheck). Status/waitingOn unchanged: Follow up / Rob.",
+          "text": "11/6 about 8:00 AM ET: B Dub browser reconfirm - \"Strong SaaS management\" still a real link to https://tellennium.com/saas-license-management/ on the public overspending article. Sophie\u2019s 11/6 morning sync still listed #17 as plain text on the public page; hub keeps verified-live (this recheck). Status/waitingOn unchanged: Follow up / Rob.",
           "verified": true
         },
         {
@@ -1726,7 +1726,7 @@
         {
           "date": "2026-10-13",
           "time": "6:04 PM",
-          "text": "Rob scheduled a follow-up note to Randy (goes Wed 10/14 ~8 AM): link the SaaS Guide to ID12 and delete the duplicate \"Why Familiar Tools Fall Short\"; ID13 delete the duplicate \"Establish Your SaaS Spending Baseline\" heading and fix \"ompare\" → \"Compare\" (FAQ + FAQ schema); overspend article: add hub link. Waiting on Randy.",
+          "text": "Rob scheduled a follow-up note to Randy (goes Wed 10/14 ~8 AM): link the SaaS Guide to ID12 and delete the duplicate \"Why Familiar Tools Fall Short\"; ID13 delete the duplicate \"Establish Your SaaS Spending Baseline\" heading and fix \"ompare\" \u2192 \"Compare\" (FAQ + FAQ schema); overspend article: add hub link. Waiting on Randy.",
           "verified": false
         },
         {
@@ -1904,7 +1904,7 @@
       "phase": "September",
       "priority": "HIGH",
       "action": "Investigate and resolve the 399 crawled-not-indexed pages.",
-      "howTo": "Dev + Rob export GSC 'Crawled - currently not indexed' (399). Triage each:\n• consolidate near-duplicate/thin pages into the cluster owner (301)\n• improve genuinely valuable pages\n• remove dead weight\nRoot cause is cannibalization/thin content, so coordinate with the cluster work (actions 1-3, 9, 17).\nDone when: index rate rises from 42% and the not-indexed count is trending down.",
+      "howTo": "Dev + Rob export GSC 'Crawled - currently not indexed' (399). Triage each:\n\u2022 consolidate near-duplicate/thin pages into the cluster owner (301)\n\u2022 improve genuinely valuable pages\n\u2022 remove dead weight\nRoot cause is cannibalization/thin content, so coordinate with the cluster work (actions 1-3, 9, 17).\nDone when: index rate rises from 42% and the not-indexed count is trending down.",
       "page": "GSC Coverage - 'Crawled, currently not indexed' (399)",
       "owner": "Steve",
       "due": "Sep 25",
@@ -2132,7 +2132,7 @@
         "steve": "na",
         "dev": "na"
       },
-      "waitingOn": "Greg / Shawn · Bhuvi/G2 (Capterra/GetApp emailed 10/23)",
+      "waitingOn": "Greg / Shawn \u00b7 Bhuvi/G2 (Capterra/GetApp emailed 10/23)",
       "verified": "",
       "sheetDiff": "",
       "links": {
@@ -2941,7 +2941,7 @@
       "phase": "October",
       "priority": "HIGH",
       "action": "NEW: Realign the TEM service page copy to 'telecom expense management services'.",
-      "howTo": "Randy instructions sent 10/21 (exact wording, checked against the live page):\n1. First paragraph under \"The Painful Reality for Most Enterprises\":\n   Current: \"Without proper telecom expense management, you're likely paying for services you don't use...\"\n   New: \"Without the right telecom expense management services, you're likely paying for services you don't use...\" (rest of the sentence stays the same)\n2. Heading \"What Makes Our TEM Services Different\" becomes \"What Makes Our Telecom Expense Management Services Different.\"\n3. Heading \"How Our TEM Platform Improves Expense Visibility and Control\" becomes \"How Our Telecom Expense Management Services Improve Visibility and Control.\"\n4. Intro under \"What Makes Our TEM Services Different\":\n   Current: \"...our cloud-native MoT® Platform manages everything in one place. Telecom, mobility, cloud, utilities, and SaaS - unified visibility without complexity.\"\n   New: \"...our cloud-native MoT® Platform manages everything in one place, with unified visibility across telecom, mobility and cloud and none of the complexity.\"\n5. In the \"You get immediate results\" dropdown:\n   Current: \"The platform handles telecom, mobile managed services, wireless expense management, cloud, utilities, and SaaS expenses in one unified system.\"\n   New: \"The platform handles telecom, mobile managed services, wireless expense management and cloud expenses in one unified system.\"\n6. Remove the \"How TEM Fits Within Your Broader Expense Management Ecosystem\" heading and paragraph, and put this one line in its place:\n   \"The same MoT® platform also covers SaaS license management (https://tellennium.com/saas-license-management/) and utility expense management (https://tellennium.com/take-control-of-utility-costs-with-proven-uem-expertise/) if you want to bring those expenses under one roof.\"\n7. Shorten the \"ServiceNow® Integration for Enterprise Mobility, Wireline, and all other Services' Management\" section. Rename the heading to \"ServiceNow® Integration\" and replace the paragraph, the \"What This Means For You\" list and the closing paragraph with:\n   \"Already using ServiceNow? Our telecom expense management capabilities plug into your existing workflows through pre-built, certified integrations, so you can provision services and report on telecom assets without building anything custom. Learn more about our ServiceNow integration (https://tellennium.com/7-ways-to-streamline-enterprise-expense-management-with-servicenow/).\"\n8. Remove the \"MOT® Platform Overview:\" and \"Access Through ServiceNow:\" sections. Both repeat text from earlier on the page.\n9. Image alt text: change \"How Our TEM Platform Fixes Your Technology Expense Management Problems\" to \"How our telecom expense management services fix enterprise telecom billing problems.\"\n\nPlease hold off on the FAQ answer \"What expenses does the TEM platform manage?\" for now. Steve's developer item on this page (SEO #32) merges the FAQ blocks, so I'll send that wording after it's done.",
+      "howTo": "Randy instructions sent 10/21 (exact wording, checked against the live page):\n1. First paragraph under \"The Painful Reality for Most Enterprises\":\n   Current: \"Without proper telecom expense management, you're likely paying for services you don't use...\"\n   New: \"Without the right telecom expense management services, you're likely paying for services you don't use...\" (rest of the sentence stays the same)\n2. Heading \"What Makes Our TEM Services Different\" becomes \"What Makes Our Telecom Expense Management Services Different.\"\n3. Heading \"How Our TEM Platform Improves Expense Visibility and Control\" becomes \"How Our Telecom Expense Management Services Improve Visibility and Control.\"\n4. Intro under \"What Makes Our TEM Services Different\":\n   Current: \"...our cloud-native MoT\u00ae Platform manages everything in one place. Telecom, mobility, cloud, utilities, and SaaS - unified visibility without complexity.\"\n   New: \"...our cloud-native MoT\u00ae Platform manages everything in one place, with unified visibility across telecom, mobility and cloud and none of the complexity.\"\n5. In the \"You get immediate results\" dropdown:\n   Current: \"The platform handles telecom, mobile managed services, wireless expense management, cloud, utilities, and SaaS expenses in one unified system.\"\n   New: \"The platform handles telecom, mobile managed services, wireless expense management and cloud expenses in one unified system.\"\n6. Remove the \"How TEM Fits Within Your Broader Expense Management Ecosystem\" heading and paragraph, and put this one line in its place:\n   \"The same MoT\u00ae platform also covers SaaS license management (https://tellennium.com/saas-license-management/) and utility expense management (https://tellennium.com/take-control-of-utility-costs-with-proven-uem-expertise/) if you want to bring those expenses under one roof.\"\n7. Shorten the \"ServiceNow\u00ae Integration for Enterprise Mobility, Wireline, and all other Services' Management\" section. Rename the heading to \"ServiceNow\u00ae Integration\" and replace the paragraph, the \"What This Means For You\" list and the closing paragraph with:\n   \"Already using ServiceNow? Our telecom expense management capabilities plug into your existing workflows through pre-built, certified integrations, so you can provision services and report on telecom assets without building anything custom. Learn more about our ServiceNow integration (https://tellennium.com/7-ways-to-streamline-enterprise-expense-management-with-servicenow/).\"\n8. Remove the \"MOT\u00ae Platform Overview:\" and \"Access Through ServiceNow:\" sections. Both repeat text from earlier on the page.\n9. Image alt text: change \"How Our TEM Platform Fixes Your Technology Expense Management Problems\" to \"How our telecom expense management services fix enterprise telecom billing problems.\"\n\nPlease hold off on the FAQ answer \"What expenses does the TEM platform manage?\" for now. Steve's developer item on this page (SEO #32) merges the FAQ blocks, so I'll send that wording after it's done.",
       "page": "Page: /telecom-expense-management/\nKeyword: telecom expense management services",
       "owner": "Rob",
       "due": "Oct 23",
@@ -2987,7 +2987,7 @@
         {
           "date": "2026-12-09",
           "time": "4:40 PM ET",
-          "text": "Wed 12/9 about 4:40 PM ET (B Dub, WordPress REST content plus a fresh page load in real Chrome): TEM service page 46835 was modified today at 2:27:50 PM ET (site time, same as GMT). All nine #33 rows now match the 10/21 and 11/23 spec. Row 2 heading is now 'What Makes Our Telecom Expense Management Services Different'. The duplicate heading 'How Our Telecom Expense Management Services Improve Visibility and Control' is gone, so it appears once. The row 6 heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' is gone and the one line 'The same MoT® platform also covers SaaS license management and utility expense management...' stays, with both links. Rows 1, 3, 4, 5, 7, 8 and 9 still match. One leftover outside the nine rows: the paragraph 'While other TEM vendors and TEM companies juggle multiple systems...' appears twice in a row under the row 2 heading (the second copy sat under the removed duplicate heading). The image between them has alt text 'What Makes Our TEM Services Different'. Note: the first page load without a cache-busting address still served the old copy from before today's edit. Marked Completed (verified live). The FAQ answer hold for #32 is unchanged.",
+          "text": "Wed 12/9 about 4:40 PM ET (B Dub, WordPress REST content plus a fresh page load in real Chrome): TEM service page 46835 was modified today at 2:27:50 PM ET (site time, same as GMT). All nine #33 rows now match the 10/21 and 11/23 spec. Row 2 heading is now 'What Makes Our Telecom Expense Management Services Different'. The duplicate heading 'How Our Telecom Expense Management Services Improve Visibility and Control' is gone, so it appears once. The row 6 heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' is gone and the one line 'The same MoT\u00ae platform also covers SaaS license management and utility expense management...' stays, with both links. Rows 1, 3, 4, 5, 7, 8 and 9 still match. One leftover outside the nine rows: the paragraph 'While other TEM vendors and TEM companies juggle multiple systems...' appears twice in a row under the row 2 heading (the second copy sat under the removed duplicate heading). The image between them has alt text 'What Makes Our TEM Services Different'. Note: the first page load without a cache-busting address still served the old copy from before today's edit. Marked Completed (verified live). The FAQ answer hold for #32 is unchanged.",
           "verified": true
         },
         {
@@ -3005,7 +3005,7 @@
         {
           "date": "2026-12-03",
           "time": "4:39 PM ET",
-          "text": "Thu 12/3 ~4:39 PM ET (B Dub WP REST, UTC converted to ET): TEM service page 46835 last modified 12/3 4:28:55 PM ET. Randy's 4:33:01 PM ET reported Done (plus a duplicate at 4:34:11 PM ET) is only partly true. Remaining gaps: row 2 heading is still 'What Makes Our TEM Services Different', not 'What Makes Our Telecom Expense Management Services Different'; row 6 new line and both links are live, but the old heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' was not removed. Done as asked on this pass: row 7 heading is now 'ServiceNow® Integration', and the 'What This Means For You' list and 'Scale seamlessly...' closing paragraph are gone; row 9 image alt is now 'How our telecom expense management services fix enterprise telecom billing problems.' Still in place from earlier: rows 1, 3, 4, 5, and 8. The FAQ answer 'What expenses does the TEM platform manage?' was correctly left as-is. Status stays Follow up (yellow), waiting on Randy.",
+          "text": "Thu 12/3 ~4:39 PM ET (B Dub WP REST, UTC converted to ET): TEM service page 46835 last modified 12/3 4:28:55 PM ET. Randy's 4:33:01 PM ET reported Done (plus a duplicate at 4:34:11 PM ET) is only partly true. Remaining gaps: row 2 heading is still 'What Makes Our TEM Services Different', not 'What Makes Our Telecom Expense Management Services Different'; row 6 new line and both links are live, but the old heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' was not removed. Done as asked on this pass: row 7 heading is now 'ServiceNow\u00ae Integration', and the 'What This Means For You' list and 'Scale seamlessly...' closing paragraph are gone; row 9 image alt is now 'How our telecom expense management services fix enterprise telecom billing problems.' Still in place from earlier: rows 1, 3, 4, 5, and 8. The FAQ answer 'What expenses does the TEM platform manage?' was correctly left as-is. Status stays Follow up (yellow), waiting on Randy.",
           "verified": true
         },
         {
@@ -3023,7 +3023,7 @@
         {
           "date": "2026-11-30",
           "time": "6:20 PM ET",
-          "text": "Mon 11/30 ~6:20 PM ET (B Dub WP REST + live page): TEM service page (page 46835, https://tellennium.com/telecom-expense-management/, modified 11/24 9:14 AM ET; no edits since). Randy's 11/30 6:03 PM ET 'These are done as well' reply is only partly true. Remaining gaps: row 2 heading is not 'What Makes Our Telecom Expense Management Services Different' (that slot now repeats row 3's heading, 'How Our Telecom Expense Management Services Improve Visibility and Control'; an image alt still says 'What Makes Our TEM Services Different'); row 6 new line and both links are live, but the old heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' was not removed; row 7 new paragraph and the ServiceNow article link are live, but the heading was not renamed to 'ServiceNow® Integration' and the 'What This Means For You:' list and 'Scale seamlessly...' closing paragraph are still there; row 9 image alt is still 'How Our TEM Platform Fixes Your Technology Expense Management Problems'. Done as asked: row 1 ('Without the right telecom expense management services...'), row 3 heading, row 4 intro wording, row 5 dropdown wording (in the collapsed 'You get immediate results' panel), and row 8 (the 'MOT® Platform Overview' and 'Access Through ServiceNow' sections are gone). The FAQ answer 'What expenses does the TEM platform manage?' was correctly left as-is. Status stays Follow up (yellow), waiting on Randy.",
+          "text": "Mon 11/30 ~6:20 PM ET (B Dub WP REST + live page): TEM service page (page 46835, https://tellennium.com/telecom-expense-management/, modified 11/24 9:14 AM ET; no edits since). Randy's 11/30 6:03 PM ET 'These are done as well' reply is only partly true. Remaining gaps: row 2 heading is not 'What Makes Our Telecom Expense Management Services Different' (that slot now repeats row 3's heading, 'How Our Telecom Expense Management Services Improve Visibility and Control'; an image alt still says 'What Makes Our TEM Services Different'); row 6 new line and both links are live, but the old heading 'How TEM Fits Within Your Broader Expense Management Ecosystem' was not removed; row 7 new paragraph and the ServiceNow article link are live, but the heading was not renamed to 'ServiceNow\u00ae Integration' and the 'What This Means For You:' list and 'Scale seamlessly...' closing paragraph are still there; row 9 image alt is still 'How Our TEM Platform Fixes Your Technology Expense Management Problems'. Done as asked: row 1 ('Without the right telecom expense management services...'), row 3 heading, row 4 intro wording, row 5 dropdown wording (in the collapsed 'You get immediate results' panel), and row 8 (the 'MOT\u00ae Platform Overview' and 'Access Through ServiceNow' sections are gone). The FAQ answer 'What expenses does the TEM platform manage?' was correctly left as-is. Status stays Follow up (yellow), waiting on Randy.",
           "verified": true
         },
         {
@@ -3099,23 +3099,30 @@
       "due": "2027",
       "week": "Wk 14+ (Oct)",
       "sheetStatus": "On hold",
-      "status": "On hold",
-      "light": "gray",
+      "status": "Waiting",
+      "light": "yellow",
       "parties": {
-        "rob": "na",
-        "randy": "hold",
+        "rob": "done",
+        "randy": "partial",
         "steve": "na",
         "dev": "na"
       },
-      "waitingOn": "Randy (later, 2027)",
-      "verified": "Mon 11/23 ~12:45 PM ET (B Dub WebFetch): /telecom-expense-management-faqs/ still loads 200 OK (not redirected); header menu links still waiting on Steve then Dev.",
+      "waitingOn": "Randy",
+      "verified": "Wed 12/23 12:45 PM ET (B Dub browser check): Resources > Guides already points to /your-guide-to-telecom-expense-management/ (HTTP 200, no redirect). Resources > FAQs still points to /telecom-expense-management-faqs/ (redirects to /telecom-expense-management-tem-faq/).",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Randy: fix the two main-menu links in 2027 (Steve Loom 12/2, Rob confirmed 12/2 3:37 PM ET).",
+      "nextStep": "Randy: update Resources > FAQs menu link in WordPress from /telecom-expense-management-faqs/ to /telecom-expense-management-tem-faq/ (Rob sent note 12/23 1:24 PM ET).",
       "updates": [
+        {
+          "date": "2026-12-23",
+          "time": "1:24 PM ET",
+          "by": "Rob (via chat)",
+          "text": "Rob sent Randy plain steps to update Resources > FAQs menu link from /telecom-expense-management-faqs/ to /telecom-expense-management-tem-faq/. Resources > Guides already verified pointing to /your-guide-to-telecom-expense-management/ (HTTP 200).",
+          "verified": true
+        },
         {
           "date": "2026-12-22",
           "time": "4:31 PM ET",
@@ -3149,10 +3156,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-11-23",
-        "by": "B Dub (WP REST + WebFetch)"
+        "date": "2026-12-23",
+        "by": "Rob + B Dub"
       },
-      "updateText": "#34 reset check 11/23 ~12:45 PM ET (B Dub WebFetch): /telecom-expense-management-faqs/ still loads separately; header menu fixes stay Waiting on Steve then Dev."
+      "updateText": "Wed 12/23 1:24 PM ET: Rob sent Randy the Resources > FAQs menu link swap (Guides already verified clean). Moved from On hold to Waiting on Randy."
     },
     {
       "id": "35",
