@@ -1468,25 +1468,32 @@
       "owner": "Randy",
       "due": "Aug 14",
       "week": "Wk 07 (Aug 11-15)",
-      "sheetStatus": "Not started",
-      "status": "Waiting",
-      "light": "yellow",
+      "sheetStatus": "Done",
+      "status": "Completed",
+      "light": "green",
       "parties": {
         "rob": "done",
-        "randy": "partial",
+        "randy": "done",
         "steve": "na",
         "dev": "na"
       },
-      "waitingOn": "Randy",
-      "verified": "",
+      "waitingOn": "Completed (verified live 12/30)",
+      "verified": "2026-12-30: Contact button fixed (verified live 12/30), clearing 152 of 169 redirect URLs.",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": "",
         "redirectWorksheet": "https://tellenniumhuboversightvercel.vercel.app/seo/support/SEO15_redirect_worksheet.csv"
       },
-      "nextStep": "Randy: change the 'Contact Us to Find Out More' button in Elementor blog template 5357 from ?page_id=3388 to https://tellennium.com/contact/ (Rob sent note 12/23 1:46 PM ET; clears 152 of 169 redirect URLs).",
+      "nextStep": "Completed: Contact button fixed (verified live 12/30), clearing 152 of 169 redirect URLs.",
       "updates": [
+        {
+          "date": "2026-12-30",
+          "time": "12:47 PM ET",
+          "by": "Randy (Rob forwarded screenshot)",
+          "text": "Wed 12/30 12:47 PM ET: Randy replied \"Resolved\" to the Contact button note (template 5357). Verified on a fresh copy of a live post: the button now links to https://tellennium.com/contact/, which clears the 152 of 169 redirect URLs caused by ?page_id=3388. Completed. Spot-check: recheck the redirect report in Search Console after Google recrawls; the remaining 17 can go in the 2027 tracker if they persist.",
+          "verified": true
+        },
         {
           "date": "2026-12-23",
           "time": "1:46 PM ET",
@@ -1521,10 +1528,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-23",
-        "by": "Rob + B Dub"
+        "date": "2026-12-30",
+        "by": "Randy + B Dub"
       },
-      "updateText": "Wed 12/23 1:46 PM ET: Rob emailed Randy the Elementor template 5357 Contact button fix (?page_id=3388 -> /contact/). Waiting on Randy."
+      "updateText": "Wed 12/30 12:47 PM ET: Randy replied \"Resolved\" to the Contact button note (template 5357). Verified on a fresh copy of a live post: the button now links to https://tellennium.com/contact/, which clears the 152 of 169 redirect URLs caused by ?page_id=3388. Completed. Spot-check: recheck the redirect report in Search Console after Google recrawls; the remaining 17 can go in the 2027 tracker if they persist."
     },
     {
       "id": "16",
@@ -1923,24 +1930,31 @@
       "owner": "Steve",
       "due": "Sep 25",
       "week": "Wk 13 (Sep 22-26)",
-      "sheetStatus": "In progress",
-      "status": "Waiting",
-      "light": "yellow",
+      "sheetStatus": "Done",
+      "status": "Completed",
+      "light": "green",
       "parties": {
         "rob": "done",
-        "randy": "partial",
+        "randy": "done",
         "steve": "done",
         "dev": "na"
       },
-      "waitingOn": "Randy",
-      "verified": "",
+      "waitingOn": "Completed (verified live 12/30)",
+      "verified": "2026-12-30: Contact button fixed (verified live 12/30) and ID4 confirmed indexed by Steve (12/30).",
       "sheetDiff": "Sheet says In progress. Steve sent both exports 12/4; triage done 12/23.",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "One thing remains: Randy fixes the Contact button in Elementor template 5357, changing ?page_id=3388 to https://tellennium.com/contact/ (Rob sent note 12/23). The Business Case post (ID4) is confirmed indexed (Steve, 12/30).",
+      "nextStep": "Completed: Contact button fixed (verified live 12/30) and ID4 confirmed indexed by Steve (12/30).",
       "updates": [
+        {
+          "date": "2026-12-30",
+          "time": "12:47 PM ET",
+          "by": "Randy (Rob forwarded screenshot)",
+          "text": "Wed 12/30 12:47 PM ET: Randy replied \"Resolved\" to the Contact button note. B Dub checked a fresh copy of a live blog post: the 'Contact Us to Find Out More' button now links to https://tellennium.com/contact/ and no ?page_id=3388 link remains. Steve confirmed ID4 indexed earlier today. Completed. Spot-check: the site cache still serves some older copies with the old link until it refreshes, and the junk URLs drop out of Search Console as Google recrawls.",
+          "verified": true
+        },
         {
           "date": "2026-12-30",
           "time": "12:17 PM ET",
@@ -2008,9 +2022,9 @@
       ],
       "lastUpdate": {
         "date": "2026-12-30",
-        "by": "Steve via Rob email"
+        "by": "Randy + B Dub"
       },
-      "updateText": "Wed 12/30 12:17 PM ET: Steve checked Search Console. The Business Case post (ID4) is already indexed, so no indexing request was needed; Google last crawled it Dec 27. December so far (through Dec 29): 2 impressions, no clicks, average position 4.5. Steve's part is done. Still waiting on Randy for the Elementor template 5357 Contact button fix (sent 12/23)."
+      "updateText": "Wed 12/30 12:47 PM ET: Randy replied \"Resolved\" to the Contact button note. B Dub checked a fresh copy of a live blog post: the 'Contact Us to Find Out More' button now links to https://tellennium.com/contact/ and no ?page_id=3388 link remains. Steve confirmed ID4 indexed earlier today. Completed. Spot-check: the site cache still serves some older copies with the old link until it refreshes, and the junk URLs drop out of Search Console as Google recrawls."
     },
     {
       "id": "20",
@@ -3140,24 +3154,31 @@
       "owner": "Randy",
       "due": "2027",
       "week": "Wk 14+ (Oct)",
-      "sheetStatus": "On hold",
-      "status": "Waiting",
-      "light": "yellow",
+      "sheetStatus": "Done",
+      "status": "Completed",
+      "light": "green",
       "parties": {
         "rob": "done",
-        "randy": "partial",
+        "randy": "done",
         "steve": "na",
         "dev": "na"
       },
-      "waitingOn": "Randy",
-      "verified": "Wed 12/23 12:45 PM ET (B Dub browser check): Resources > Guides already points to /your-guide-to-telecom-expense-management/ (HTTP 200, no redirect). Resources > FAQs still points to /telecom-expense-management-faqs/ (redirects to /telecom-expense-management-tem-faq/).",
+      "waitingOn": "Completed (verified live 12/30)",
+      "verified": "2026-12-30: Resources > FAQs menu link verified live 12/30.",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Randy: update Resources > FAQs menu link in WordPress from /telecom-expense-management-faqs/ to /telecom-expense-management-tem-faq/ (Rob sent note 12/23 1:24 PM ET).",
+      "nextStep": "Completed: Resources > FAQs menu link verified live 12/30.",
       "updates": [
+        {
+          "date": "2026-12-30",
+          "time": "12:47 PM ET",
+          "by": "Randy (Rob forwarded screenshot)",
+          "text": "Wed 12/30 12:47 PM ET: Randy replied \"Resolved\" to the FAQs menu note. Verified on a fresh copy of the homepage: Resources > FAQs now links to https://tellennium.com/telecom-expense-management-tem-faq/. Completed.",
+          "verified": true
+        },
         {
           "date": "2026-12-23",
           "time": "1:24 PM ET",
@@ -3198,10 +3219,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-23",
-        "by": "Rob + B Dub"
+        "date": "2026-12-30",
+        "by": "Randy + B Dub"
       },
-      "updateText": "Wed 12/23 1:24 PM ET: Rob sent Randy the Resources > FAQs menu link swap (Guides already verified clean). Moved from On hold to Waiting on Randy."
+      "updateText": "Wed 12/30 12:47 PM ET: Randy replied \"Resolved\" to the FAQs menu note. Verified on a fresh copy of the homepage: Resources > FAQs now links to https://tellennium.com/telecom-expense-management-tem-faq/. Completed."
     },
     {
       "id": "35",
