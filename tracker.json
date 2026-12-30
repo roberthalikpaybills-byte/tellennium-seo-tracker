@@ -959,6 +959,12 @@
       "updates": [
         {
           "date": "2026-12-30",
+          "time": "2:34 PM ET",
+          "text": "Steve 1:1 12/30: Rob will fact-check Lightyear's claims (guaranteed ROI, no implementation fees, 60-day go-live). Then Steve reaches out to Lightyear to fix the spelling and correct any inaccurate claims. Status stays In progress.",
+          "verified": false
+        },
+        {
+          "date": "2026-12-30",
           "time": "2:01 PM ET",
           "text": "Wed 12/30 2:01 PM ET: Rob bcc'd his reply to Steve's 1:49 PM email 'Quick check on Lightyear's claims about Tellennium' (message 35590211). Steve is getting ready to send Lightyear the fix for the 'Tellenium' misspelling, and asked Rob to confirm whether their page's claims (guaranteed ROI, no implementation fees, 60-day go-live) are accurate. Rob's bcc'd reply only thanks Steve and does not answer the accuracy question. Status stays In progress, owner Steve.",
           "verified": false
@@ -1016,7 +1022,7 @@
         "date": "2026-12-30",
         "by": "Rob"
       },
-      "updateText": "Wed 12/30 2:01 PM ET: Rob bcc'd his reply to Steve's 1:49 PM email 'Quick check on Lightyear's claims about Tellennium' (message 35590211). Steve is getting ready to send Lightyear the fix for the 'Tellenium' misspelling, and asked Rob to confirm whether their page's claims (guaranteed ROI, no implementation fees, 60-day go-live) are accurate. Rob's bcc'd reply only thanks Steve and does not answer the accuracy question. Status stays In progress, owner Steve."
+      "updateText": "Steve 1:1 12/30: Rob will fact-check Lightyear's claims (guaranteed ROI, no implementation fees, 60-day go-live). Then Steve reaches out to Lightyear to fix the spelling and correct any inaccurate claims. Status stays In progress."
     },
     {
       "id": "11",
