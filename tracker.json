@@ -948,15 +948,21 @@
         "steve": "open",
         "dev": "na"
       },
-      "waitingOn": "Steve (start outreach in December 2026; may set up a bot)",
+      "waitingOn": "Rob (confirm Lightyear claims to Steve), then Steve (send fix and outreach)",
       "verified": "",
       "sheetDiff": "",
       "links": {
         "wordDoc": "https://tellennium.sharepoint.com/sites/TellenniumHome/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTellenniumHome%2FShared%20Documents%2FMarketing%2FMarketing%20Team%2FMarketing%20Efforts%2FInternet%20%26%20Website%20Posts%2FPosts%20and%20Pages%2F1%2E%20Pending%20Approval%2FSEO%20%2D%20Cannibalization%20Effort%202026&viewid=430d3415%2D051f%2D4ec4%2D9061%2D95b9fdd42f77&SLSync=F&CT=1784243484979&OR=OWA%2DNT%2DMail&CID=952c03ec%2Ddc3c%2Db4d5%2D68e2%2D4a296dd4429b&SI=SentItems",
         "legacyVercelRevisions": ""
       },
-      "nextStep": "Steve: start outreach this month (December 2026) to the TEM/MMS buyer's-guide roundups. He may set up a bot to run the outreach.",
+      "nextStep": "Steve: send Lightyear the spelling fix plus corrections to their claims once Rob confirms which are accurate (guaranteed ROI, no implementation fees, 60-day go-live). Then continue the roundup outreach.",
       "updates": [
+        {
+          "date": "2026-12-30",
+          "time": "2:01 PM ET",
+          "text": "Wed 12/30 2:01 PM ET: Rob bcc'd his reply to Steve's 1:49 PM email 'Quick check on Lightyear's claims about Tellennium' (message 35590211). Steve is getting ready to send Lightyear the fix for the 'Tellenium' misspelling, and asked Rob to confirm whether their page's claims (guaranteed ROI, no implementation fees, 60-day go-live) are accurate. Rob's bcc'd reply only thanks Steve and does not answer the accuracy question. Status stays In progress, owner Steve.",
+          "verified": false
+        },
         {
           "date": "2026-12-02",
           "time": "2:56 PM ET",
@@ -1007,10 +1013,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-02",
-        "by": "Steve"
+        "date": "2026-12-30",
+        "by": "Rob"
       },
-      "updateText": "Wed 12/2 2:56 PM ET: Source: Steve Loom 12/2 (Rob forwarded the transcript at 2:56 PM ET). Steve reconfirmed #10 is in process and said he may set up a bot to run the outreach. Status stays In progress, owner Steve, outreach target December 2026. Do not mark Completed."
+      "updateText": "Wed 12/30 2:01 PM ET: Rob bcc'd his reply to Steve's 1:49 PM email 'Quick check on Lightyear's claims about Tellennium' (message 35590211). Steve is getting ready to send Lightyear the fix for the 'Tellenium' misspelling, and asked Rob to confirm whether their page's claims (guaranteed ROI, no implementation fees, 60-day go-live) are accurate. Rob's bcc'd reply only thanks Steve and does not answer the accuracy question. Status stays In progress, owner Steve."
     },
     {
       "id": "11",
