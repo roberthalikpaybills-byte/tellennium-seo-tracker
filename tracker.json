@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:59:00-05:00",
+  "updated": "2026-12-30T12:59:00-05:00",
   "title": "Tellennium SEO Action Tracker",
   "about": "Single source for the shared SEO tracker. Edit this file, commit, push.",
   "legend": {
@@ -2055,6 +2055,13 @@
       "nextStep": "Randy: build the dedicated /managed-telecom-services/ page from the SEO Item 20 copy; then B Dub checks live. The ID25 blog (post 53524) is already live at a different address and does not close this item.",
       "updates": [
         {
+          "date": "2026-12-30",
+          "time": "12:56 PM ET",
+          "by": "B Dub",
+          "text": "Wed 12/30 12:56 PM ET live check: /managed-telecom-services/ redirects to Managed Telecom Services: What They Cover and Who Needs Them (ID25, post 53524). The dedicated Managed Telecom Services page is still missing, so #20 stays open.",
+          "verified": true
+        },
+        {
           "date": "2026-12-09",
           "time": "12:50 PM ET",
           "text": "Wed 12/9 about 12:50 PM ET (B Dub WP REST): still no post or page at slug managed-telecom-services (slug search returned none). ID25 (post 53524) was edited Tue 12/8 4:40 PM ET and now shows the section 'Who Needs Managed Telecom Services, and Who May Not?' twice (see new Randy item R-015). That is a separate content issue and does not change #20. #20 stays Waiting on Randy to build the dedicated page.",
@@ -2164,10 +2171,10 @@
         }
       ],
       "lastUpdate": {
-        "date": "2026-12-09",
+        "date": "2026-12-30",
         "by": "B Dub"
       },
-      "updateText": "Wed 12/9 about 12:50 PM ET (B Dub WP REST): still no post or page at slug managed-telecom-services (slug search returned none). ID25 (post 53524) was edited Tue 12/8 4:40 PM ET and now shows the section 'Who Needs Managed Telecom Services, and Who May Not?' twice (see new Randy item R-015). That is a separate content issue and does not change #20. #20 stays Waiting on Randy to build the dedicated page."
+      "updateText": "Wed 12/30 12:56 PM ET live check: /managed-telecom-services/ redirects to Managed Telecom Services: What They Cover and Who Needs Them (ID25, post 53524). The dedicated Managed Telecom Services page is still missing, so #20 stays open."
     },
     {
       "id": "21",
@@ -3499,8 +3506,8 @@
       "note": "Title, meta, and H2 were verified live 10/21 and stay done. The leftover typo was asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: change the first FAQ-list link text 'Telecom Expence Management - Implementation of Outsourced TEM' to 'telecom expense management services' (link target stays the same) on the TEM Guide and the FAQ page."
     }
   ],
-  "lastUpdated": "2026-12-30T11:59:00-05:00",
-  "updateNote": "Wed 12/30 11:59 AM ET scheduled refresh (B Dub): stamp updated time; consistency OK; no status changes. Live check: #34, #15, #19 and #20 still waiting on Randy.",
+  "lastUpdated": "2026-12-30T12:59:00-05:00",
+  "updateNote": "Wed 12/30 12:59 PM ET full refresh (B Dub): 23 of 36 items are Completed (green), including SEO #15, #19 and #34 closed today. SEO #20 is still waiting for the dedicated Managed Telecom Services page. The 2027 SEO tracker draft v3 is ready for Steve; this 2026 tracker remains the current record until the new plan is approved.",
   "seoPipeline": {
     "title": "SEO Pipeline",
     "subtitle": "Top three focus for full green close this week.",
@@ -3587,6 +3594,11 @@
   },
   "banner": "Updates log backfilled for all 36 items, Oct 13, 2026",
   "systemUpdates": [
+    {
+      "date": "2026-12-30",
+      "time": "12:59 PM ET",
+      "text": "Wed 12/30 12:59 PM ET: SEO #15, #19 and #34 were Completed today after Randy's fixes were verified live. Managing AI Applications in the Enterprise: Ownership, Pricing and Renewals (ID15, post 53939) is published. Live check Wed 12/30 12:58 PM ET: three of the five audit fixes are live. Managed Telecom Services: What They Cover and Who Needs Them (ID25, post 53524) has the new meta description and the corrected word \"Identify\". What to Ask Before Choosing a TEM Provider (ID28, post 53595) has the new link to Telecom Expense Management Solutions Compared (ID19, post 51269), but its first two section headings are still bold text instead of H2 headings. Enterprise Tech Expense in 2026: A Year-End Review (ID31, post 53630) still has the old meta description. Waiting on Randy for those two remaining fixes. Q1 2027 SEO tracker draft v3 is ready for Rob to send to Steve. Tracker now 23 green."
+    },
     {
       "date": "2026-12-22",
       "time": "4:26 PM ET",
@@ -3858,6 +3870,12 @@
     }
   ],
   "recheck": [
+    {
+      "ref": "R-017 / ID25, ID28, ID31",
+      "who": "Randy",
+      "text": "Live check Wed 12/30 12:58 PM ET: three of the five audit fixes are live. Managed Telecom Services: What They Cover and Who Needs Them (ID25, post 53524) has the new meta description and the corrected word \"Identify\". What to Ask Before Choosing a TEM Provider (ID28, post 53595) has the new link to Telecom Expense Management Solutions Compared (ID19, post 51269), but its first two section headings are still bold text instead of H2 headings. Enterprise Tech Expense in 2026: A Year-End Review (ID31, post 53630) still has the old meta description. Waiting on Randy for those two remaining fixes.",
+      "next": "B Dub checks again; close only when the ID28 headings and ID31 meta description are verified live."
+    },
     {
       "ref": "#2 / ID23",
       "who": "Randy",
