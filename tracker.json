@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:06:00-05:00",
+  "updated": "2026-12-30T09:05:00-05:00",
   "title": "Tellennium SEO Action Tracker",
   "about": "Single source for the shared SEO tracker. Edit this file, commit, push.",
   "legend": {
@@ -3471,7 +3471,7 @@
       "note": "Title, meta, and H2 were verified live 10/21 and stay done. The leftover typo was asked of Randy in Rob's 11/23 3:09:18 PM ET SEO Items Sync email: change the first FAQ-list link text 'Telecom Expence Management - Implementation of Outsourced TEM' to 'telecom expense management services' (link target stays the same) on the TEM Guide and the FAQ page."
     }
   ],
-  "lastUpdated": "2026-12-29T18:06:00-05:00",
+  "lastUpdated": "2026-12-30T09:05:00-05:00",
   "updateNote": "12/29 5:00 PM ET: Rob emailed Steve asking him to check the Business Case post (ID4) in Search Console and request indexing if needed. #19 stays Waiting (yellow), now on Steve and Randy.",
   "seoPipeline": {
     "title": "SEO Pipeline",
